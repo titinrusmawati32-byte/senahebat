@@ -1,0 +1,303 @@
+{
+  "entities": {
+    "SiteConfig": {
+      "title": "SiteConfig",
+      "description": "Pengaturan identitas, beranda, profil, dan jadwal SPMB SDN Sumberejo 04",
+      "type": "object",
+      "properties": {
+        "namaSekolah": { "type": "string" },
+        "alamat": { "type": "string" },
+        "telepon": { "type": "string" },
+        "email": { "type": "string" },
+        "whatsapp": { "type": "string" },
+        "jamLayanan": { "type": "string" },
+        "mapEmbedUrl": { "type": "string" },
+        "spmbStatus": { "type": "string", "enum": ["buka", "tutup"] },
+        "spmbMulai": { "type": "string" },
+        "spmbSelesai": { "type": "string" },
+        "spmbJadwalBerikutnya": { "type": "string" },
+        "biayaPendaftaran": { "type": "string" },
+        "akreditasi": { "type": "string" },
+        "jumlahSiswa": { "type": "string" },
+        "jumlahGuru": { "type": "string" },
+        "sambutanKepsek": { "type": "string" },
+        "visiTeks": { "type": "string" },
+        "misiTeks": { "type": "string" },
+        "sejarahTeks": { "type": "string" },
+        "batasHarianDaftar": { "type": "string" },
+        "alurKicker": { "type": "string" },
+        "alurJudulUtama": { "type": "string" },
+        "alurJudulSub": { "type": "string" },
+        "updatedAt": { "type": "string" },
+        "updatedBy": { "type": "string" }
+      },
+      "required": ["namaSekolah", "akreditasi"]
+    },
+    "AdminUser": {
+      "title": "AdminUser",
+      "description": "Pengguna resmi panel administrasi dan CMS sekolah",
+      "type": "object",
+      "properties": {
+        "email": {
+          "type": "string",
+          "format": "email",
+          "description": "Alamat email terdaftar admin di Firebase Authentication"
+        },
+        "username": {
+          "type": "string",
+          "description": "ID Pengguna / Username rahasia admin",
+          "pattern": "^[a-zA-Z0-9_\\-\\.]+$",
+          "maxLength": 64
+        },
+        "displayName": {
+          "type": "string",
+          "description": "Nama lengkap pejabat/staf pengelola CMS",
+          "maxLength": 100
+        },
+        "role": {
+          "type": "string",
+          "description": "Peran hak akses (superadmin, editor, admin_spmb, panitia)",
+          "enum": ["superadmin", "editor", "admin_spmb", "panitia"]
+        },
+        "status": {
+          "type": "string",
+          "enum": ["active", "suspended"]
+        },
+        "createdAt": {
+          "type": "string",
+          "description": "Waktu pembuatan data akun"
+        },
+        "updatedAt": {
+          "type": "string",
+          "description": "Waktu pembaruan data akun"
+        }
+      },
+      "required": ["email", "username", "displayName", "role"]
+    },
+    "AdminWhitelist": {
+      "title": "AdminWhitelist",
+      "description": "Daftar email Google atau akun pengguna yang diizinkan mengakses sistem administrasi CMS",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "email": {
+          "type": "string",
+          "format": "email",
+          "description": "Email Google resmi admin yang terdaftar di database"
+        },
+        "username": { "type": "string" },
+        "displayName": { "type": "string" },
+        "role": {
+          "type": "string",
+          "enum": ["superadmin", "editor", "admin_spmb", "panitia"]
+        },
+        "status": {
+          "type": "string",
+          "enum": ["active", "suspended"]
+        },
+        "updatedAt": { "type": "string" }
+      },
+      "required": ["email", "role", "status"]
+    },
+    "AlurHarianItem": {
+      "title": "AlurHarianItem",
+      "description": "Fase ritme dan alur harian siswa di SDN Sumberejo 04",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "urutan": { "type": "number" },
+        "waktu": { "type": "string" },
+        "kategori": { "type": "string" },
+        "judul": { "type": "string" },
+        "subjudul": { "type": "string" },
+        "deskripsi": { "type": "string" },
+        "poin": { "type": "string" },
+        "metrikNilai": { "type": "string" },
+        "metrikLabel": { "type": "string" },
+        "tema": { "type": "string", "enum": ["emerald", "gold", "cyan", "amber"] },
+        "fotoUrl": { "type": "string" },
+        "tampil": { "type": "boolean" },
+        "updatedAt": { "type": "string" }
+      },
+      "required": ["id", "judul", "waktu"]
+    },
+    "PengumumanItem": {
+      "title": "PengumumanItem",
+      "description": "Pengumuman dan berita kegiatan sekolah",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "judul": { "type": "string" },
+        "tanggal": { "type": "string" },
+        "kategori": { "type": "string" },
+        "isi": { "type": "string" },
+        "fotoUrl": { "type": "string" },
+        "tampil": { "type": "boolean" },
+        "updatedAt": { "type": "string" }
+      },
+      "required": ["id", "judul"]
+    },
+    "GuruItem": {
+      "title": "GuruItem",
+      "description": "Data dewan guru dan tenaga kependidikan",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "nama": { "type": "string" },
+        "jabatan": { "type": "string" },
+        "fotoUrl": { "type": "string" },
+        "urutan": { "type": "number" },
+        "tampil": { "type": "boolean" },
+        "updatedAt": { "type": "string" }
+      },
+      "required": ["id", "nama", "jabatan"]
+    },
+    "EkskulItem": {
+      "title": "EkskulItem",
+      "description": "Program ekstrakurikuler sekolah",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "nama": { "type": "string" },
+        "deskripsi": { "type": "string" },
+        "pembina": { "type": "string" },
+        "jadwal": { "type": "string" },
+        "fotoUrl": { "type": "string" },
+        "tampil": { "type": "boolean" },
+        "updatedAt": { "type": "string" }
+      },
+      "required": ["id", "nama"]
+    },
+    "FasilitasItem": {
+      "title": "FasilitasItem",
+      "description": "Data sarana dan prasarana sekolah",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "nama": { "type": "string" },
+        "deskripsi": { "type": "string" },
+        "fotoUrl": { "type": "string" },
+        "urutan": { "type": "number" },
+        "tampil": { "type": "boolean" },
+        "updatedAt": { "type": "string" }
+      },
+      "required": ["id", "nama"]
+    },
+    "GaleriItem": {
+      "title": "GaleriItem",
+      "description": "Dokumentasi foto dan video kegiatan sekolah",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "judul": { "type": "string" },
+        "tanggal": { "type": "string" },
+        "tipe": { "type": "string", "enum": ["foto", "video"] },
+        "url": { "type": "string" },
+        "tampil": { "type": "boolean" },
+        "updatedAt": { "type": "string" }
+      },
+      "required": ["id", "judul"]
+    },
+    "MediaItem": {
+      "title": "MediaItem",
+      "description": "Pustaka media terunggah CMS",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "fileId": { "type": "string" },
+        "url": { "type": "string" },
+        "alt": { "type": "string" },
+        "namaAsli": { "type": "string" },
+        "diunggah": { "type": "string" },
+        "createdAt": { "type": "string" }
+      },
+      "required": ["id", "url"]
+    },
+    "PendaftarItem": {
+      "title": "PendaftarItem",
+      "description": "Data pendaftar peserta didik baru (SPMB)",
+      "type": "object",
+      "properties": {
+        "nomorPendaftaran": { "type": "string" },
+        "waktuDaftar": { "type": "string" },
+        "namaMurid": { "type": "string" },
+        "nik": { "type": "string" },
+        "tempatLahir": { "type": "string" },
+        "tanggalLahir": { "type": "string" },
+        "jenisKelamin": { "type": "string" },
+        "namaOrtu": { "type": "string" },
+        "nikOrtu": { "type": "string" },
+        "hp": { "type": "string" },
+        "email": { "type": "string" },
+        "alamat": { "type": "string" },
+        "asalTk": { "type": "string" },
+        "status": { "type": "string" },
+        "catatanAdmin": { "type": "string" }
+      },
+      "required": ["nomorPendaftaran", "namaMurid", "nik"]
+    },
+    "ActivityLogItem": {
+      "title": "ActivityLogItem",
+      "description": "Rekam jejak aktivitas admin CMS",
+      "type": "object",
+      "properties": {
+        "waktu": { "type": "string" },
+        "pengguna": { "type": "string" },
+        "aksi": { "type": "string" },
+        "modul": { "type": "string" },
+        "ringkasan": { "type": "string" }
+      },
+      "required": ["waktu", "pengguna", "aksi"]
+    }
+  },
+  "firestore": {
+    "/settings/{docId}": {
+      "schema": "SiteConfig",
+      "description": "Pengaturan utama identitas, beranda, profil, dan SPMB sekolah"
+    },
+    "/admins/{adminId}": {
+      "schema": "AdminUser",
+      "description": "Dokumen profil dan izin admin berdasarkan UID Firebase Auth"
+    },
+    "/whitelist/{whitelistId}": {
+      "schema": "AdminWhitelist",
+      "description": "Daftar email Google yang diperbolehkan masuk ke portal admin CMS"
+    },
+    "/alur_harian/{itemId}": {
+      "schema": "AlurHarianItem",
+      "description": "Koleksi fase ritme & alur harian sekolah untuk seksi storytelling"
+    },
+    "/pengumuman/{itemId}": {
+      "schema": "PengumumanItem",
+      "description": "Koleksi berita dan pengumuman sekolah"
+    },
+    "/guru/{itemId}": {
+      "schema": "GuruItem",
+      "description": "Koleksi dewan guru dan tenaga kependidikan"
+    },
+    "/ekskul/{itemId}": {
+      "schema": "EkskulItem",
+      "description": "Koleksi program ekstrakurikuler"
+    },
+    "/fasilitas/{itemId}": {
+      "schema": "FasilitasItem",
+      "description": "Koleksi sarana dan fasilitas sekolah"
+    },
+    "/galeri/{itemId}": {
+      "schema": "GaleriItem",
+      "description": "Koleksi dokumentasi foto dan video kegiatan"
+    },
+    "/media/{itemId}": {
+      "schema": "MediaItem",
+      "description": "Pustaka media yang diunggah melalui CMS"
+    },
+    "/pendaftar/{regId}": {
+      "schema": "PendaftarItem",
+      "description": "Koleksi pendaftar peserta didik baru (SPMB)"
+    },
+    "/activity_logs/{logId}": {
+      "schema": "ActivityLogItem",
+      "description": "Koleksi rekam log aktivitas admin CMS"
+    }
+  }
+}

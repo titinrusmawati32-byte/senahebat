@@ -1,0 +1,117 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Default-deny catch-all
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isVerified() {
+      return isSignedIn() && request.auth.token.email_verified == true;
+    }
+
+    function isOwner(userId) {
+      return isSignedIn() && request.auth.uid == userId;
+    }
+
+    function isBootstrappedAdmin() {
+      return isVerified() && (
+        request.auth.token.email == 'bahanajarp@gmail.com'
+      );
+    }
+
+    function isWhitelistedEmail() {
+      return isVerified() &&
+        request.auth.token.email != null &&
+        exists(/databases/$(database)/documents/whitelist/$(request.auth.token.email)) &&
+        get(/databases/$(database)/documents/whitelist/$(request.auth.token.email)).data.status != 'suspended';
+    }
+
+    function isAdmin() {
+      return isBootstrappedAdmin() || isWhitelistedEmail() || (
+        isSignedIn() &&
+        exists(/databases/$(database)/documents/admins/$(request.auth.uid)) &&
+        get(/databases/$(database)/documents/admins/$(request.auth.uid)).data.status != 'suspended'
+      );
+    }
+
+    function isValidAdminUser(data) {
+      return data.keys().hasAll(['email', 'username', 'displayName', 'role']) &&
+             data.email is string && data.email.size() <= 120 &&
+             data.username is string && data.username.size() >= 2 && data.username.size() <= 64 &&
+             data.displayName is string && data.displayName.size() <= 120 &&
+             data.role in ['superadmin', 'editor', 'admin_spmb', 'panitia'];
+    }
+
+    match /admins/{adminId} {
+      allow get: if isOwner(adminId) || isAdmin();
+      allow list: if isAdmin();
+      allow create, update: if isValidAdminUser(request.resource.data) && (
+        isAdmin() || (isOwner(adminId) && (isBootstrappedAdmin() || isWhitelistedEmail()))
+      );
+      allow delete: if isAdmin() && !isOwner(adminId);
+    }
+
+    match /whitelist/{whitelistId} {
+      // Izinkan pengguna yang baru login dengan Google memeriksa apakah email miliknya sendiri terdaftar di whitelist
+      allow get: if isAdmin() || (isVerified() && request.auth.token.email == whitelistId);
+      allow list: if isAdmin();
+      allow write: if isAdmin();
+    }
+
+    match /settings/{docId} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    match /alur_harian/{itemId} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    match /pengumuman/{itemId} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    match /guru/{itemId} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    match /ekskul/{itemId} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    match /fasilitas/{itemId} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    match /galeri/{itemId} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    match /media/{itemId} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    match /pendaftar/{regId} {
+      allow read: if true;
+      allow create: if true;
+      allow update, delete: if isAdmin();
+    }
+
+    match /activity_logs/{logId} {
+      allow read, write: if isAdmin();
+    }
+  }
+}

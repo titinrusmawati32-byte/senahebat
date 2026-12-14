@@ -1,0 +1,1655 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SDN Sumberejo 04 Ambulu — Unggul dalam Prestasi, Santun Berbudi</title>
+  <meta name="description" content="Website Resmi SDN Sumberejo 04 Ambulu, Kabupaten Jember. Sekolah Dasar unggulan berkarakter luhur, cerdas, berprestasi, dan ramah anak. Informasi Profil, Pengumuman, Galeri, dan Pendaftaran SPMB Online.">
+  <meta property="og:title" content="SDN Sumberejo 04 Ambulu — Unggul dalam Prestasi, Santun Berbudi">
+  <meta property="og:description" content="Website Resmi SDN Sumberejo 04 Ambulu, Kabupaten Jember. Informasi Profil Sekolah, Dewan Guru, Program Unggulan, Pengumuman, dan Pendaftaran SPMB Online.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="assets/img/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="gridora-landing worldline-landing">
+
+  <!-- [8. PELENGKAP] Progress Bar Tipis di Atas Halaman (Mengikuti Posisi Scroll) -->
+  <div class="morph-scroll-progress-wrap" aria-hidden="true">
+    <div class="morph-scroll-progress-bar" id="morphScrollProgressBar"></div>
+  </div>
+
+  <!-- Sapuan Cahaya Scanline Retro saat Melewati Batas Bagian Baru -->
+  <div class="wl-scanline-overlay" id="wlScanlineOverlay" aria-hidden="true">
+    <div class="wl-scanline-beam" id="wlScanlineBeam"></div>
+    <div class="wl-scanline-grid"></div>
+  </div>
+
+  <!-- ==========================================
+       WORLDLINE 3-CAPSULE FLOATING NAVIGATION HEADER
+       ========================================== -->
+  <header class="site-header gridora-header" id="siteHeader">
+    <div class="container">
+      <nav class="navbar gridora-navbar" aria-label="Navigasi Utama">
+        <!-- Capsule 1: Brand Wordmark -->
+        <a href="#beranda" class="brand gridora-brand wl-brand-pill">
+          <span class="wl-brand-badge" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+              <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+            </svg>
+          </span>
+          <span class="brand-title" data-config="namaSekolah">SDN Sumberejo 04</span>
+        </a>
+
+        <button class="nav-toggle" id="navToggle" type="button" aria-label="Buka navigasi menu" aria-expanded="false" aria-controls="navMenu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <!-- Capsule 2: Clean Ivory Floating Navigation Links -->
+        <ul class="nav-menu gridora-nav-menu wl-nav-pill" id="navMenu">
+          <li class="nav-drawer-header">
+            <div class="gridora-drawer-brand" style="color: #F5EFE6;">
+              <img src="assets/img/logo.svg" alt="Logo SDN Sumberejo 04" width="32" height="32">
+              <span>SDN Sumberejo 04</span>
+            </div>
+            <button type="button" class="nav-drawer-close" id="navCloseBtn" aria-label="Tutup menu navigasi">✕</button>
+          </li>
+          <li><a href="#beranda" class="nav-link active">Beranda</a></li>
+          <li><a href="#alur-proses" class="nav-link">Alur</a></li>
+          <li><a href="#program" class="nav-link">Program</a></li>
+          <li><a href="#profil" class="nav-link">Profil</a></li>
+          <li><a href="#pengumuman" class="nav-link">Pengumuman</a></li>
+          <li><a href="#guru" class="nav-link">Guru</a></li>
+          <li><a href="#galeri" class="nav-link">Galeri</a></li>
+          <li><a href="#spmb" class="nav-link">SPMB</a></li>
+          <li class="nav-cta-mobile-item"><a href="#spmb" class="nav-link nav-cta" data-cta-morph="spmb" onclick="event.preventDefault(); openSpmbModal(this)">Daftar SPMB</a></li>
+        </ul>
+
+        <!-- Capsule 3: Dark Glass Action Pill -->
+        <div class="gridora-header-cta wl-cta-pill">
+          <button type="button" class="wl-cta-secondary-link" data-cta-morph="cek-status" onclick="openCekStatusModal(this)">Cek Status</button>
+          <a href="#spmb" class="btn-gridora-pill wl-btn-primary" data-cta-morph="spmb" onclick="event.preventDefault(); openSpmbModal(this)">
+            <span class="wl-btn-sweep-inner">
+              <span class="wl-btn-sweep-track">
+                <span>Daftar SPMB</span>
+                <span aria-hidden="true">Daftar SPMB</span>
+              </span>
+            </span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+          </a>
+        </div>
+      </nav>
+
+      <!-- Lencana Transisi Singkat Dynamic Island saat Melewati Batas Bagian -->
+      <div class="wl-boundary-badge" id="wlBoundaryBadge" aria-live="polite" aria-atomic="true">
+        <span class="wl-boundary-code" id="wlBoundaryCode">01</span>
+        <span class="wl-boundary-sep" aria-hidden="true">&middot;</span>
+        <span class="wl-boundary-text" id="wlBoundaryText">Beranda &amp; Ekosistem</span>
+      </div>
+    </div>
+  </header>
+  <div class="nav-backdrop" id="navBackdrop" aria-hidden="true"></div>
+
+  <!-- ==========================================
+       MAIN CONTENT (WORLDLINE ARCHITECTURAL FLOW)
+       ========================================== -->
+  <main id="main-content">
+
+    <!-- 1. ATMOSPHERIC WORLDLINE HERO SECTION (PAGI AKADEMIK & MALAM KARAKTER) -->
+    <section class="gridora-hero" id="beranda" data-hero-mode="morning">
+      <div class="gridora-hero-canvas" id="heroPavilionWrap">
+        <img
+          src="/assets/img/school-building-full.jpeg"
+          alt="Gedung SDN Sumberejo 04 Ambulu — Pagi Akademik"
+          id="heroPhotoMorning"
+          class="gridora-hero-photo gridora-hero-photo-morning"
+          fetchpriority="high"
+        >
+        <img
+          src="/assets/aistudio/image_e537deb1.png"
+          alt="Gedung SDN Sumberejo 04 Ambulu — Malam Karakter"
+          id="heroPhotoNight"
+          class="gridora-hero-photo gridora-hero-photo-night"
+        >
+
+        <!-- Subtle Organic Morph Blobs -->
+        <div class="morph-hero-blobs-layer" aria-hidden="true">
+          <div class="morph-hero-blob morph-blob-1"></div>
+          <div class="morph-hero-blob morph-blob-2"></div>
+          <div class="morph-hero-blob morph-blob-3"></div>
+        </div>
+
+        <!-- Subtle Ambient Firefly Overlay -->
+        <svg class="gridora-hero-morph-svg" id="heroMorphSceneSvg" viewBox="0 0 1440 900" fill="none" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <g class="morph-fireflies" fill="#F2A36B">
+            <circle class="firefly f-1" cx="380" cy="640" r="2.8"/>
+            <circle class="firefly f-2" cx="690" cy="655" r="2.4"/>
+            <circle class="firefly f-3" cx="845" cy="635" r="3.2"/>
+            <circle class="firefly f-4" cx="1055" cy="540" r="2.6"/>
+            <circle class="firefly f-5" cx="1220" cy="650" r="2.5"/>
+          </g>
+        </svg>
+
+        <!-- Night Rain & Lightning Canvas for Malam Karakter -->
+        <div id="gridoraNightWeatherRoot" class="gridora-night-weather-mount" aria-hidden="true"></div>
+
+        <!-- Subtle Floating Architectural Decorative Elements (3D Mouse Depth Parallax) -->
+        <div class="wl-hero-floating-deco" id="heroFloatingDecoLayer" aria-hidden="true">
+          <div class="wl-deco-orb wl-deco-orb-a" data-hero-deco="far"></div>
+          <div class="wl-deco-ring wl-deco-ring-a" data-hero-deco="far"></div>
+          <div class="wl-deco-prism wl-deco-prism-a" data-hero-deco="near"></div>
+          <div class="wl-deco-prism wl-deco-prism-b" data-hero-deco="near"></div>
+          <div class="wl-deco-ring wl-deco-ring-b" data-hero-deco="near"></div>
+        </div>
+
+        <!-- Adaptive Top & Bottom Scrim -->
+        <div class="gridora-hero-scrim"></div>
+      </div>
+
+      <div class="container gridora-hero-inner wl-hero-split-inner">
+        <div class="wl-hero-copy-col">
+          <div class="gridora-hero-headings" id="heroHeadingsMorphBox">
+            <div class="wl-hero-kicker">
+              <span aria-hidden="true">✦</span>
+              <span>AMBULU, JEMBER · TERAKREDITASI <span data-config="akreditasi">A</span></span>
+            </div>
+            <h1 class="gridora-display-title">
+              <span class="gridora-title-primary" id="heroHeadlinePrimary">Cerdas di kelas.</span>
+              <span class="gridora-title-secondary" id="heroHeadlineSecondary">Santun di masyarakat.</span>
+            </h1>
+          </div>
+
+          <div class="gridora-hero-dock-wrap">
+            <div class="gridora-switcher-dock" id="heroSwitcherDock" role="tablist" aria-label="Siklus Pembelajaran Harian" data-active-mode="morning">
+              <span class="gridora-switcher-glider" id="heroSwitcherGlider" aria-hidden="true"></span>
+              <button type="button" role="tab" aria-selected="true" id="btnHeroModeMorning" class="gridora-switch-tab active" onclick="switchGridoraHeroMode('morning')">
+                <span class="gridora-switch-title">
+                  <svg class="switch-icon-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2"></path><path d="M12 20v2"></path><path d="m4.93 4.93 1.41 1.41"></path><path d="m17.66 17.66 1.41 1.41"></path><path d="M2 12h2"></path><path d="M20 12h2"></path><path d="m6.34 17.66-1.41 1.41"></path><path d="m19.07 4.93-1.41 1.41"></path></svg>
+                  <span>Pagi Akademik</span>
+                </span>
+                <span class="gridora-switch-sub">Literasi, sains &amp; nalar kritis</span>
+              </button>
+              <button type="button" role="tab" aria-selected="false" id="btnHeroModeAfternoon" class="gridora-switch-tab" onclick="switchGridoraHeroMode('afternoon')">
+                <span class="gridora-switch-title">
+                  <svg class="switch-icon-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path></svg>
+                  <span>Malam Karakter</span>
+                </span>
+                <span class="gridora-switch-sub">Budi pekerti, pramuka &amp; bakat</span>
+              </button>
+            </div>
+
+            <p class="gridora-hero-caption" id="heroModeCaption">
+              <strong data-config="namaSekolah">SDN Sumberejo 04 Ambulu</strong> menyelenggarakan ekosistem pendidikan dasar negeri yang memadukan keunggulan Kurikulum Nasional dengan pembinaan karakter luhur dan bakat siswa setiap harinya.
+            </p>
+
+            <div class="gridora-hero-actions">
+              <a href="#spmb" class="btn-gridora-pill wl-btn-primary btn-gridora-lg" data-cta-morph="spmb" onclick="event.preventDefault(); openSpmbModal(this)">
+                <span class="wl-btn-sweep-inner">
+                  <span class="wl-btn-sweep-track">
+                    <span>Daftar SPMB Online</span>
+                    <span aria-hidden="true">Daftar SPMB Online</span>
+                  </span>
+                </span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+              </a>
+              <a href="#alur-proses" class="btn-gridora-ghost">Lihat Alur Pendaftaran</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Floating Orbiting Hero Exploded Layer-by-Layer Anatomy -->
+        <div class="wl-hero-anatomy-col" id="heroExplodedStage" data-exploded="false" aria-label="Anatomi Lapisan Ekosistem Sekolah">
+          <div class="wl-orbit-halo wl-orbit-halo-outer" aria-hidden="true"></div>
+          <div class="wl-orbit-halo wl-orbit-halo-inner" aria-hidden="true"></div>
+
+          <div class="wl-exploded-stack" id="heroExplodedStack">
+            <!-- Lapisan 01: Fondasi Karakter & Budaya 5S -->
+            <div class="wl-anatomy-layer wl-layer-base" data-hero-layer="0">
+              <div class="wl-layer-head">
+                <span class="wl-layer-index">Lapisan 01</span>
+                <span class="wl-layer-title">Fondasi Karakter 5S</span>
+              </div>
+              <p class="wl-layer-desc">Pembiasaan doa pagi, adab santun &amp; sekolah ramah anak.</p>
+            </div>
+
+            <!-- Lapisan 02: Kurikulum Nasional & Ekologi -->
+            <div class="wl-anatomy-layer wl-layer-mid" data-hero-layer="1">
+              <div class="wl-layer-head">
+                <span class="wl-layer-index">Lapisan 02</span>
+                <span class="wl-layer-title">Kurikulum Nasional &amp; TOGA</span>
+              </div>
+              <p class="wl-layer-desc">Literasi 15 menit, numerasi aktif &amp; laboratorium kebun hijau.</p>
+            </div>
+
+            <!-- Lapisan 03: Pendampingan Dewan Pendidik -->
+            <div class="wl-anatomy-layer wl-layer-upper" data-hero-layer="2">
+              <div class="wl-layer-head">
+                <span class="wl-layer-index">Lapisan 03</span>
+                <span class="wl-layer-title"><span data-config="jumlahGuru">19</span> Pendidik Tersertifikasi</span>
+              </div>
+              <p class="wl-layer-desc">Wali kelas I–VI, pembina Pramuka, olahraga &amp; seni daerah.</p>
+            </div>
+
+            <!-- Lapisan 04: Puncak Ekosistem Kampus -->
+            <div class="wl-anatomy-layer wl-layer-top" data-hero-layer="3">
+              <div class="wl-layer-media">
+                <img src="/assets/aistudio/image_65df5734.png" alt="Kampus SDN Sumberejo 04 Ambulu" id="heroAnatomyThumb" loading="eager">
+                <span class="wl-layer-badge">Akreditasi <strong data-config="akreditasi">A</strong> · Bebas Biaya</span>
+              </div>
+              <div class="wl-layer-foot">
+                <div>
+                  <span class="wl-layer-index">Lapisan 04 · Kampus Utama</span>
+                  <div class="wl-layer-main-title">SDN Sumberejo 04 Ambulu</div>
+                </div>
+                <span class="wl-layer-stat"><span data-config="jumlahSiswa">287</span>+ Siswa</span>
+              </div>
+            </div>
+          </div>
+
+          <button type="button" class="wl-anatomy-toggle-btn" id="btnToggleHeroAnatomy" aria-pressed="false">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+            <span>Pisahkan Lapisan 3D</span>
+          </button>
+        </div>
+
+        <a href="#alur-proses" class="wl-hero-scroll-cue wl-hero-scroll-bottom" aria-label="Gulir ke Alur Pendaftaran">
+          <span>Scroll</span>
+          <span class="wl-scroll-line" aria-hidden="true"></span>
+        </a>
+      </div>
+
+      <!-- 3D School Building Scroll Reveal Foreground Cutout Layer (Borderless, Pixel-Synchronized) -->
+      <div class="hero-building-3d-stage" id="heroBuilding3DStage" data-testid="hero-building-3d-stage" aria-hidden="true">
+        <div class="hero-building-3d-cutout-wrap" id="heroBuilding3DCard" data-testid="hero-building-3d-card">
+          <img
+            src="/assets/img/school-building-cutout.png"
+            alt=""
+            class="hero-building-3d-cutout-img"
+            decoding="async"
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. WORLDLINE 3-STEP SHOWCASE SECTION (ALUR PENDAFTARAN SPMB) -->
+    <section class="wl-steps-section" id="alur-proses" aria-label="Alur Pendaftaran SPMB">
+      <svg class="wl-topo-bg" viewBox="0 0 1440 700" fill="none" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M-80 180 C 260 40, 620 290, 980 140 C 1200 48, 1380 110, 1520 180" stroke="#1E3A2F" stroke-opacity="0.06" stroke-width="1.5"/>
+        <path d="M-80 280 C 290 140, 640 390, 1020 230 C 1250 130, 1390 210, 1520 260" stroke="#1E3A2F" stroke-opacity="0.05" stroke-width="1.5"/>
+        <path d="M-80 420 C 310 290, 680 510, 1080 360 C 1270 290, 1410 350, 1520 400" stroke="#1E3A2F" stroke-opacity="0.045" stroke-width="1.5"/>
+        <path d="M-80 560 C 340 460, 720 620, 1140 500 C 1310 450, 1430 490, 1520 530" stroke="#1E3A2F" stroke-opacity="0.04" stroke-width="1.5"/>
+      </svg>
+
+      <div class="container">
+        <div class="wl-steps-header">
+          <div class="wl-kicker-tag">
+            <span aria-hidden="true">✦</span>
+            <span>Alur Pendaftaran SPMB</span>
+          </div>
+          <h2 class="wl-display-h2">
+            Tiga langkah mudah,
+            <span class="wl-accent-line">sepuluh menit dari rumah.</span>
+          </h2>
+          <p class="wl-steps-sub">
+            Seluruh tahapan penerimaan murid baru di <strong data-config="namaSekolah">SDN Sumberejo 04 Ambulu</strong> dirancang ringkas, transparan, dan 100% bebas biaya tanpa antrean panjang.
+          </p>
+        </div>
+
+        <svg class="wl-steps-connector-svg" viewBox="0 0 1160 44" fill="none" aria-hidden="true">
+          <path d="M 190 24 Q 385 4, 580 24 T 970 24" stroke="#E9824A" stroke-opacity="0.48" stroke-width="2" stroke-dasharray="6 6"/>
+          <circle cx="190" cy="24" r="5" fill="#E9824A"/>
+          <circle cx="580" cy="24" r="5" fill="#E9824A"/>
+          <circle cx="970" cy="24" r="5" fill="#E9824A"/>
+        </svg>
+
+        <div class="wl-steps-grid">
+          <!-- Langkah 1 -->
+          <article class="wl-step-card">
+            <span class="wl-step-pill">01 · Persiapan Berkas</span>
+            <div class="wl-step-mock" aria-hidden="true">
+              <div class="wl-mock-searchbar">
+                <span>Cek kelengkapan dokumen SPMB...</span>
+                <span class="wl-mock-search-dot">Wajib</span>
+              </div>
+              <div class="wl-mock-chips">
+                <span class="wl-mock-chip is-highlight">Kartu Keluarga (KK)</span>
+                <span class="wl-mock-chip is-highlight">Akta Kelahiran</span>
+                <span class="wl-mock-chip">Usia 6–7 Tahun</span>
+                <span class="wl-mock-chip">Surat TK/PAUD</span>
+              </div>
+            </div>
+            <div>
+              <h3 class="wl-step-title">Siapkan Dokumen Inti</h3>
+              <p class="wl-step-desc">Siapkan foto atau scan Kartu Keluarga dan Akta Kelahiran asli (maks. 2 MB) dengan pencahayaan yang jelas.</p>
+            </div>
+          </article>
+
+          <!-- Langkah 2 -->
+          <article class="wl-step-card">
+            <span class="wl-step-pill">02 · Isi Formulir Online</span>
+            <div class="wl-step-mock" aria-hidden="true">
+              <div class="wl-mock-photo-box">
+                <img src="/assets/aistudio/image_65df5734.png" alt="" loading="lazy">
+                <span class="wl-mock-photo-badge">Portal Resmi · Gratis 100%</span>
+              </div>
+              <div class="wl-mock-chips" style="margin-top: 0.65rem;">
+                <span class="wl-mock-chip is-highlight">Formulir Daring 24 Jam</span>
+                <span class="wl-mock-chip">Tanpa Biaya</span>
+              </div>
+            </div>
+            <div>
+              <h3 class="wl-step-title">Lengkapi Biodata Murid</h3>
+              <p class="wl-step-desc">Masukkan NIK calon murid, data orang tua/wali, serta unggah berkas langsung melalui tombol Daftar SPMB Online.</p>
+            </div>
+          </article>
+
+          <!-- Langkah 3 -->
+          <article class="wl-step-card">
+            <span class="wl-step-pill">03 · Pantau Verifikasi</span>
+            <div class="wl-step-mock" aria-hidden="true">
+              <div class="wl-mock-ticket">
+                <div style="font-size: 0.72rem; color: rgba(245, 239, 230, 0.7);">Nomor Bukti Pendaftaran Resmi</div>
+                <div class="wl-mock-ticket-code">SPMB-2027-0001</div>
+              </div>
+              <div class="wl-mock-chips">
+                <span class="wl-mock-chip is-highlight">Status: Terverifikasi</span>
+                <span class="wl-mock-chip">Cetak Bukti</span>
+                <span class="wl-mock-chip">Info WhatsApp</span>
+              </div>
+            </div>
+            <div>
+              <h3 class="wl-step-title">Simpan Nomor &amp; Cek Status</h3>
+              <p class="wl-step-desc">Salin nomor bukti otomatis dan pantau hasil verifikasi panitia kapan saja melalui fitur Cek Status Pendaftaran.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. WORLDLINE WINDING SVG ROADMAP (#program: FASE TUMBUH & EKSTRAKURIKULER) -->
+    <section class="wl-roadmap-section" id="program" aria-label="Roadmap Pembelajaran dan Ekstrakurikuler">
+      <svg class="wl-topo-bg" viewBox="0 0 1440 900" fill="none" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M-100 120 C 320 10, 620 260, 1080 110 C 1280 50, 1410 90, 1540 160" stroke="#F5EFE6" stroke-opacity="0.06" stroke-width="1.5"/>
+        <path d="M-100 340 C 360 220, 680 460, 1140 310 C 1320 250, 1440 300, 1540 350" stroke="#F5EFE6" stroke-opacity="0.05" stroke-width="1.5"/>
+        <path d="M-100 620 C 340 490, 720 710, 1160 560 C 1340 500, 1450 560, 1540 610" stroke="#F5EFE6" stroke-opacity="0.05" stroke-width="1.5"/>
+      </svg>
+
+      <div class="container">
+        <div class="wl-roadmap-header">
+          <div class="wl-kicker-tag">
+            <span aria-hidden="true">✦</span>
+            <span>Peta Tumbuh Siswa</span>
+          </div>
+          <h2 class="wl-display-h2">
+            Empat fase tumbuh
+            <span class="wl-accent-line">di SDN Sumberejo 04.</span>
+          </h2>
+          <p class="wl-roadmap-sub">
+            Setiap hari di sekolah tersusun sebagai perjalanan pembelajaran yang seimbang: menajamkan nalar akademik, menumbuhkan kepedulian ekologi, dan mengasah budi pekerti luhur.
+          </p>
+        </div>
+
+        <div class="wl-roadmap-container" id="wlRoadmapContainer">
+          <!-- Winding S-Curve SVG Track Drawn Progressively on Scroll -->
+          <svg class="wl-roadmap-svg-track" viewBox="0 0 800 1040" fill="none" preserveAspectRatio="none" aria-hidden="true">
+            <path
+              id="wlRoadmapPathBase"
+              d="M 400 105 C 585 185, 585 280, 400 365 C 215 450, 215 555, 400 645 C 585 735, 585 845, 400 945"
+              stroke="rgba(245, 239, 230, 0.22)"
+              stroke-width="3"
+              stroke-dasharray="9 9"
+              stroke-linecap="round"
+            />
+            <path
+              id="wlRoadmapPathActive"
+              d="M 400 105 C 585 185, 585 280, 400 365 C 215 450, 215 555, 400 645 C 585 735, 585 845, 400 945"
+              stroke="#E9824A"
+              stroke-width="3.5"
+              stroke-linecap="round"
+            />
+          </svg>
+
+          <div class="wl-roadmap-stops">
+            <!-- Stop 1 (Left) -->
+            <div class="wl-stop-row">
+              <article class="wl-stop-card">
+                <div class="wl-stop-card-media">
+                  <img src="/assets/aistudio/image_65df5734.png" alt="Penyambutan Pagi dan Pembiasaan 5S di SDN Sumberejo 04" loading="lazy">
+                </div>
+                <div class="wl-stop-card-body">
+                  <div>
+                    <span class="wl-stop-tag">06:45 WIB · Pagi</span>
+                    <h3 class="wl-stop-title">Penyambutan Pagi &amp; Budaya 5S</h3>
+                    <p class="wl-stop-desc">Dewan guru menyambut kedatangan siswa di gerbang sekolah dengan Senyum, Sapa, Salam, doa pagi, dan pembiasaan disiplin.</p>
+                  </div>
+                  <a href="#profil" class="wl-stop-action">Pelajari Budaya Sekolah &rarr;</a>
+                </div>
+              </article>
+              <div class="wl-road-pin is-active" data-wl-stop="0">1</div>
+              <div class="wl-stop-spacer" aria-hidden="true"></div>
+            </div>
+
+            <!-- Stop 2 (Right) -->
+            <div class="wl-stop-row">
+              <div class="wl-stop-spacer" aria-hidden="true"></div>
+              <div class="wl-road-pin" data-wl-stop="1">2</div>
+              <article class="wl-stop-card">
+                <div class="wl-stop-card-media">
+                  <img src="/assets/img/school-literacy.jpg" alt="Gerakan Literasi, Numerasi dan Eksperimen Sains di Kelas" loading="lazy">
+                </div>
+                <div class="wl-stop-card-body">
+                  <div>
+                    <span class="wl-stop-tag">07:15 WIB · Inti</span>
+                    <h3 class="wl-stop-title">Literasi, Numerasi &amp; Sains Aktif</h3>
+                    <p class="wl-stop-desc">15 menit membaca buku pengayaan sebelum pembelajaran Kurikulum Nasional berbasis proyek, kolaborasi, dan eksperimen kelas.</p>
+                  </div>
+                  <a href="#guru" class="wl-stop-action">Kenali Dewan Pendidik &rarr;</a>
+                </div>
+              </article>
+            </div>
+
+            <!-- Stop 3 (Left) -->
+            <div class="wl-stop-row">
+              <article class="wl-stop-card">
+                <div class="wl-stop-card-media">
+                  <img src="/assets/img/school-garden.jpg" alt="Taman TOGA Sekolah Hijau dan Ramah Anak" loading="lazy">
+                </div>
+                <div class="wl-stop-card-body">
+                  <div>
+                    <span class="wl-stop-tag">10:00 WIB · Ekologi</span>
+                    <h3 class="wl-stop-title">Taman TOGA &amp; Sekolah Ramah Anak</h3>
+                    <p class="wl-stop-desc">Pembelajaran luar ruang merawat apotek hidup, kebersihan lingkungan, serta ekosistem belajar yang bebas perundungan.</p>
+                  </div>
+                  <a href="#fasilitas" class="wl-stop-action">Lihat Fasilitas Belajar &rarr;</a>
+                </div>
+              </article>
+              <div class="wl-road-pin" data-wl-stop="2">3</div>
+              <div class="wl-stop-spacer" aria-hidden="true"></div>
+            </div>
+
+            <!-- Stop 4 (Right) -->
+            <div class="wl-stop-row">
+              <div class="wl-stop-spacer" aria-hidden="true"></div>
+              <div class="wl-road-pin" data-wl-stop="3">4</div>
+              <article class="wl-stop-card">
+                <div class="wl-stop-card-media">
+                  <img src="/assets/img/school-scouts.jpg" alt="Latihan Pramuka, Kepemimpinan dan Ekstrakurikuler Sore" loading="lazy">
+                </div>
+                <div class="wl-stop-card-body">
+                  <div>
+                    <span class="wl-stop-tag">13:30 WIB · Talenta</span>
+                    <h3 class="wl-stop-title">Pramuka, Seni &amp; Bakat Siswa</h3>
+                    <p class="wl-stop-desc">Ekstrakurikuler terarah yang mengasah kemandirian, olahraga, kesenian daerah, serta kesiapan siswa mengikuti lomba kecamatan hingga kabupaten.</p>
+                  </div>
+                  <a href="#ekskulContainer" class="wl-stop-action">Daftar Ekstrakurikuler &rarr;</a>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+
+        <!-- Dynamic Ekstrakurikuler Grid (CMS Connected) -->
+        <div class="gridora-subheader-row">
+          <div>
+            <span class="gridora-card-kicker">PENGEMBANGAN TALENTA</span>
+            <h3 class="gridora-subheading">Kegiatan Ekstrakurikuler Pilihan</h3>
+          </div>
+          <a href="#galeri" class="gridora-link-arrow">Dokumentasi Kegiatan &rarr;</a>
+        </div>
+
+        <div class="card-grid tri-col" id="ekskulContainer">
+          <!-- Dirender otomatis oleh assets/js/main.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. WORLDLINE BENTO METRICS + MARQUEE (#angka-mutu) -->
+    <section class="wl-metrics-section" id="angka-mutu" aria-label="Indikator Mutu dan Angka Institusi">
+      <div class="container">
+        <div class="wl-steps-header" style="margin-bottom: 1rem;">
+          <div class="wl-kicker-tag">
+            <span aria-hidden="true">✦</span>
+            <span>Mutu &amp; Transparansi</span>
+          </div>
+          <h2 class="wl-display-h2">
+            Akreditasi A unggul,
+            <span class="wl-accent-line">transparan dan terpercaya.</span>
+          </h2>
+          <p class="wl-steps-sub">
+            Dipercaya keluarga di Kecamatan Ambulu, Kabupaten Jember · Layanan aktif <span data-config="jamLayanan">Senin - Jumat, 07:00 - 13:00 WIB</span>.
+          </p>
+        </div>
+
+        <div class="wl-metrics-grid">
+          <!-- Metric 1 -->
+          <article class="wl-metric-card">
+            <div class="wl-metric-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg>
+            </div>
+            <div>
+              <div class="wl-metric-value">Peringkat <span class="stat-number" data-config="akreditasi">A</span></div>
+              <div class="wl-metric-label">Akreditasi BAN-S/M Nasional</div>
+              <p class="wl-metric-sub">Memenuhi seluruh standar kurikulum, tata kelola, dan mutu pendidik.</p>
+            </div>
+          </article>
+
+          <!-- Metric 2 -->
+          <article class="wl-metric-card">
+            <div class="wl-metric-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M22 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+            </div>
+            <div>
+              <div class="wl-metric-value"><span class="stat-number" data-config="jumlahSiswa">287</span>+</div>
+              <div class="wl-metric-label">Peserta Didik Aktif</div>
+              <p class="wl-metric-sub">Tersebar merata di jenjang Kelas 1 hingga Kelas 6 dengan pendampingan wali kelas.</p>
+            </div>
+          </article>
+
+          <!-- Metric 3 (Featured Dark Emerald Card matching Worldline #1E3A2F accent block) -->
+          <article class="wl-metric-card is-featured">
+            <div class="wl-metric-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><polyline points="9 12 11 14 15 10"></polyline></svg>
+            </div>
+            <div>
+              <div class="wl-metric-value" data-config="biayaPendaftaran">Rp 0 / Gratis</div>
+              <div class="wl-metric-label">Bebas Biaya Pendaftaran SPMB</div>
+              <p class="wl-metric-sub">Sebagai sekolah dasar negeri, seluruh proses formulir hingga verifikasi bebas pungutan biaya.</p>
+            </div>
+          </article>
+
+          <!-- Metric 4 -->
+          <article class="wl-metric-card">
+            <div class="wl-metric-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path></svg>
+            </div>
+            <div>
+              <div class="wl-metric-value"><span class="stat-number" data-config="jumlahGuru">19</span></div>
+              <div class="wl-metric-label">Pendidik &amp; Tenaga Kependidikan</div>
+              <p class="wl-metric-sub">Guru kelas, guru agama, penjaskes, dan staf kependidikan tersertifikasi.</p>
+            </div>
+          </article>
+
+          <!-- Metric 5 -->
+          <article class="wl-metric-card">
+            <div class="wl-metric-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+            </div>
+            <div>
+              <div class="wl-metric-value"><span class="stat-number">100</span>%</div>
+              <div class="wl-metric-label">Tingkat Kelulusan Murni</div>
+              <p class="wl-metric-sub">Alumni siap melanjutkan ke SMP unggulan di Kecamatan Ambulu dan sekitarnya.</p>
+            </div>
+          </article>
+
+          <!-- Metric 6 -->
+          <article class="wl-metric-card">
+            <div class="wl-metric-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+            </div>
+            <div>
+              <div class="wl-metric-value"><span class="stat-number" data-counter-start="1900">1960</span></div>
+              <div class="wl-metric-label">Mengabdi Lebih dari 65 Tahun</div>
+              <p class="wl-metric-sub">Berdiri sejak 1960 mendidik lintas generasi warga Dusun Krajan Kidul, Sumberejo.</p>
+            </div>
+          </article>
+        </div>
+
+        <!-- Horizontal Infinite Marquee of School Highlights -->
+        <div class="wl-marquee-wrap" aria-label="Pilar Sekolah">
+          <div class="wl-marquee-track">
+            <span class="wl-marquee-chip"><span class="wl-marquee-chip-dot"></span>Gerakan Literasi Pagi</span>
+            <span class="wl-marquee-chip"><span class="wl-marquee-chip-dot"></span>Sekolah Ramah Anak</span>
+            <span class="wl-marquee-chip"><span class="wl-marquee-chip-dot"></span>Taman Apotek Hidup (TOGA)</span>
+            <span class="wl-marquee-chip"><span class="wl-marquee-chip-dot"></span>Pembiasaan 5S &amp; Adab</span>
+            <span class="wl-marquee-chip"><span class="wl-marquee-chip-dot"></span>Pramuka Siaga &amp; Penggalang</span>
+            <span class="wl-marquee-chip"><span class="wl-marquee-chip-dot"></span>SPMB Daring Bebas Biaya</span>
+            <span class="wl-marquee-chip"><span class="wl-marquee-chip-dot"></span>Akreditasi A Unggul</span>
+            <span class="wl-marquee-chip"><span class="wl-marquee-chip-dot"></span>Guru Tersertifikasi</span>
+            <!-- Duplicate track for seamless loop -->
+            <span class="wl-marquee-chip" aria-hidden="true"><span class="wl-marquee-chip-dot"></span>Gerakan Literasi Pagi</span>
+            <span class="wl-marquee-chip" aria-hidden="true"><span class="wl-marquee-chip-dot"></span>Sekolah Ramah Anak</span>
+            <span class="wl-marquee-chip" aria-hidden="true"><span class="wl-marquee-chip-dot"></span>Taman Apotek Hidup (TOGA)</span>
+            <span class="wl-marquee-chip" aria-hidden="true"><span class="wl-marquee-chip-dot"></span>Pembiasaan 5S &amp; Adab</span>
+            <span class="wl-marquee-chip" aria-hidden="true"><span class="wl-marquee-chip-dot"></span>Pramuka Siaga &amp; Penggalang</span>
+            <span class="wl-marquee-chip" aria-hidden="true"><span class="wl-marquee-chip-dot"></span>SPMB Daring Bebas Biaya</span>
+            <span class="wl-marquee-chip" aria-hidden="true"><span class="wl-marquee-chip-dot"></span>Akreditasi A Unggul</span>
+            <span class="wl-marquee-chip" aria-hidden="true"><span class="wl-marquee-chip-dot"></span>Guru Tersertifikasi</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3B. STICKY SCROLL STORYTELLING (REACT + GSAP SCROLLTRIGGER SCRUB) -->
+    <div id="gridoraStickyStoryRoot"></div>
+
+    <!-- Scroll-Driven Organic SVG Curve Morph Divider (Ivory -> Deep Emerald) -->
+    <div class="gridora-morph-divider" aria-hidden="true">
+      <svg viewBox="0 0 1440 96" preserveAspectRatio="none" class="gridora-morph-wave-svg">
+        <path id="morphWaveTopPath" fill="#1E3A2F" d="M0,96 Q720,8 1440,96 L1440,96 L0,96 Z"></path>
+      </svg>
+    </div>
+
+    <!-- 4. THE PLATFORM WORKSPACE SECTION (DARK FOREST #0B2414 + INTERACTIVE WHITE PORTAL) -->
+    <section class="gridora-dark-platform" id="profil">
+      <div class="container">
+        <!-- Landed 3D School Building Visual Anchor (Frameless Transparent Cutout + Light Parallax) -->
+        <div class="profil-building-cutout-stage" id="profilBuildingBannerStage">
+          <div class="profil-building-cutout-figure" id="profilBuildingBanner" data-testid="profil-building-banner">
+            <div class="profil-building-cutout-media" id="profilBuildingBannerMedia">
+              <img
+                src="/assets/img/school-building-cutout.png"
+                alt="Gedung Utama SDN Sumberejo 04 Ambulu"
+                class="profil-building-cutout-img"
+                loading="lazy"
+                decoding="async"
+              >
+            </div>
+          </div>
+        </div>
+
+        <div class="gridora-dark-header">
+          <span class="gridora-dark-kicker">PROFIL &amp; EKOSISTEM SEKOLAH</span>
+          <h2 class="gridora-dark-title" id="profilRevealTitle" data-building-reveal-text="title">Satu ruang tenang untuk tumbuh kembang anak sepanjang hari.</h2>
+          <p class="gridora-dark-sub" id="profilRevealSub" data-building-reveal-text="sub">
+            Sambutan kepala sekolah, visi-misi institusi, sejarah berdirinya sekolah, dan profil satuan pendidikan tersaji berdampingan secara transparan. Pilih tab di bawah untuk menjelajahi identitas sekolah.
+          </p>
+        </div>
+
+        <!-- White Rounded-3xl Interactive 3D Console Deck Shell -->
+        <div class="wl-console-deck-stage" id="wlConsoleDeckStage">
+          <div class="gridora-workspace-card wl-console-deck" id="gridoraWorkspaceCard" data-active-ws="sambutan">
+            <div class="wl-console-gold-spotlight" id="wlConsoleGoldSpotlight" aria-hidden="true"></div>
+            <!-- Workspace Top Bar -->
+          <div class="gridora-ws-topbar">
+            <div class="gridora-ws-brand">
+              <span class="gridora-logo-mark" aria-hidden="true">
+                <span class="g-dot g-dot-tl"></span>
+                <span class="g-dot g-dot-tr"></span>
+                <span class="g-dot g-dot-bl"></span>
+                <span class="g-dot g-dot-br"></span>
+              </span>
+            </div>
+
+            <div class="gridora-ws-tabs" role="tablist" aria-label="Menu Ruang Informasi Sekolah">
+              <button type="button" role="tab" aria-selected="true" class="gridora-ws-tab active" data-ws-tab="sambutan" onclick="switchWorkspaceTab('sambutan')">Sambutan &amp; Ikhtisar</button>
+              <button type="button" role="tab" aria-selected="false" class="gridora-ws-tab" data-ws-tab="visimisi" onclick="switchWorkspaceTab('visimisi')">Visi &amp; Misi</button>
+              <button type="button" role="tab" aria-selected="false" class="gridora-ws-tab" data-ws-tab="identitas" onclick="switchWorkspaceTab('identitas')">Sejarah &amp; Identitas</button>
+              <a href="#pengumuman" class="gridora-ws-tab-link">Pengumuman</a>
+              <a href="#guru" class="gridora-ws-tab-link">Dewan Guru</a>
+            </div>
+
+            <div class="gridora-ws-right">
+              <a href="#profil" class="gridora-ws-search-pill">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                <span>Profil Lengkap</span>
+              </a>
+              <span class="gridora-ws-avatar" title="SDN Sumberejo 04">04</span>
+            </div>
+          </div>
+
+          <div class="gridora-ws-body">
+            <!-- Workspace Side Rail + Main Content -->
+            <div class="gridora-ws-title-row">
+              <div>
+                <h3 class="gridora-ws-heading" data-config="namaSekolah">SDN SUMBEREJO 04 AMBULU</h3>
+                <p class="gridora-ws-subtext" data-config="alamat">Jl. Lapangan No. 88 Krajan Kidul, Desa Sumberejo, Kec. Ambulu, Kab. Jember, Jawa Timur</p>
+              </div>
+              <div class="gridora-ws-range-group" role="group" aria-label="Filter Fokus Pendidikan">
+                <button type="button" class="gridora-range-btn active" data-ws-range="sambutan" onclick="switchWorkspaceTab('sambutan')">Sambutan</button>
+                <button type="button" class="gridora-range-btn" data-ws-range="visimisi" onclick="switchWorkspaceTab('visimisi')">Visi Misi</button>
+                <button type="button" class="gridora-range-btn" data-ws-range="identitas" onclick="switchWorkspaceTab('identitas')">Data Satuan</button>
+              </div>
+            </div>
+
+            <!-- 4 Metric KPI Cards inside Workspace (Matching Gridora's 4 sparkline cards) -->
+            <div class="gridora-ws-kpi-grid">
+              <div class="gridora-kpi-card">
+                <span class="gridora-kpi-label">Peringkat Akreditasi</span>
+                <div class="gridora-kpi-main">
+                  <span class="gridora-kpi-val" data-config="akreditasi">A</span>
+                  <span class="gridora-kpi-unit">Unggul</span>
+                  <svg class="gridora-sparkline" viewBox="0 0 80 28" fill="none" aria-hidden="true">
+                    <path class="morph-spark-path" id="sparkPath1" d="M4 22 L22 18 L40 15 L58 9 L76 5" stroke="#176C2D" stroke-width="2" stroke-linecap="round"/>
+                    <circle cx="76" cy="5" r="3.5" fill="#176C2D"/>
+                  </svg>
+                </div>
+                <span class="gridora-kpi-foot">↗ Terakreditasi Standar Nasional</span>
+              </div>
+
+              <div class="gridora-kpi-card">
+                <span class="gridora-kpi-label">Peserta Didik Aktif</span>
+                <div class="gridora-kpi-main">
+                  <span class="gridora-kpi-val" data-config="jumlahSiswa">286</span>
+                  <span class="gridora-kpi-unit">Siswa</span>
+                  <svg class="gridora-sparkline" viewBox="0 0 80 28" fill="none" aria-hidden="true">
+                    <path class="morph-spark-path" id="sparkPath2" d="M4 20 L24 16 L44 14 L60 10 L76 6" stroke="#176C2D" stroke-width="2" stroke-linecap="round"/>
+                    <circle cx="76" cy="6" r="3.5" fill="#176C2D"/>
+                  </svg>
+                </div>
+                <span class="gridora-kpi-foot">↗ Kelas 1 s.d. Kelas 6 Aktif</span>
+              </div>
+
+              <div class="gridora-kpi-card">
+                <span class="gridora-kpi-label">Pendidik &amp; Kependidikan</span>
+                <div class="gridora-kpi-main">
+                  <span class="gridora-kpi-val" data-config="jumlahGuru">19</span>
+                  <span class="gridora-kpi-unit">Personel</span>
+                </div>
+                <div class="gridora-kpi-bar" aria-hidden="true">
+                  <div class="gridora-kpi-bar-fill" id="kpiGuruBarFill" style="width: 92%;"></div>
+                </div>
+                <span class="gridora-kpi-foot">Kualifikasi S1 &amp; Pendidik Tersertifikasi</span>
+              </div>
+
+              <div class="gridora-kpi-card">
+                <span class="gridora-kpi-label">Biaya Pendaftaran SPMB</span>
+                <div class="gridora-kpi-main">
+                  <span class="gridora-kpi-val gridora-kpi-val-sm" data-config="biayaPendaftaran">Gratis</span>
+                </div>
+                <span class="gridora-kpi-foot">↗ 100% Bebas Pungutan Biaya</span>
+              </div>
+            </div>
+
+            <!-- Workspace Dynamic Panels (All rendered in DOM for SEO & CMS hydration, highlighted by active tab) -->
+            <div class="gridora-ws-panels" id="wsPanelsContainer">
+              <!-- Panel A: Sambutan Kepala Sekolah & Visi Ringkas -->
+              <div class="gridora-ws-main-grid" id="wsPanelSambutan">
+                <div class="gridora-ws-panel-card sambutan-box">
+                  <div class="sambutan-photo-frame" id="sambutanPhotoFrame">
+                    <div style="font-size: 4.5rem; line-height: 1;" aria-hidden="true">👨‍🏫</div>
+                    <div class="sambutan-badge-pill">Kepala Sekolah SDN Sumberejo 04</div>
+                  </div>
+                  <div class="gridora-sambutan-copy">
+                    <span class="gridora-card-kicker">SAMBUTAN KEPALA SEKOLAH</span>
+                    <h4 class="gridora-sambutan-title">Sinergi Sekolah dan Keluarga untuk Masa Depan Anak Bangsa</h4>
+                    <div class="sambutan-quote" data-config="sambutanKepsek">
+                      Assalamu’alaikum Warahmatullahi Wabarakatuh. Puji syukur kita panjatkan ke hadirat Tuhan Yang Maha Esa. Melalui portal resmi SDN Sumberejo 04 Ambulu ini, kami berkomitmen memberikan layanan pendidikan dasar yang berkualitas, transparan, dan adaptif terhadap perkembangan zaman. Mari bersama-sama mendampingi putra-putri kita tumbuh menjadi pribadi yang beriman, cerdas, santun, dan berdaya saing.
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Right Column inside Workspace: Komposisi Kurikulum & Visi -->
+                <div class="gridora-ws-side-card">
+                  <div class="gridora-mix-header">
+                    <span class="gridora-mix-title" id="wsMixTitle">Komposisi Fokus Pendidikan</span>
+                    <span class="gridora-mix-sub" id="wsMixSub">Proporsi harian</span>
+                  </div>
+                  <div class="gridora-mix-bar" id="wsMixBar" aria-hidden="true">
+                    <span id="mixSeg1" style="width: 42%; background: #176C2D;"></span>
+                    <span id="mixSeg2" style="width: 28%; background: #D99B26;"></span>
+                    <span id="mixSeg3" style="width: 18%; background: #2A6F97;"></span>
+                    <span id="mixSeg4" style="width: 12%; background: #8FA691;"></span>
+                  </div>
+                  <div class="gridora-mix-legend" id="wsMixLegend">
+                    <div><span class="legend-swatch" style="background:#176C2D;"></span> Literasi &amp; Sains <strong id="mixVal1">42%</strong></div>
+                    <div><span class="legend-swatch" style="background:#D99B26;"></span> Karakter &amp; Adab <strong id="mixVal2">28%</strong></div>
+                    <div><span class="legend-swatch" style="background:#2A6F97;"></span> Minat &amp; Ekskul <strong id="mixVal3">18%</strong></div>
+                    <div><span class="legend-swatch" style="background:#8FA691;"></span> Ekologi &amp; Sehat <strong id="mixVal4">12%</strong></div>
+                  </div>
+
+                  <div class="gridora-visi-highlight">
+                    <span class="gridora-card-kicker">VISI UTAMA INSTITUSI</span>
+                    <p class="gridora-visi-quote" data-config="visiTeks">
+                      "MENJADI SEKOLAH KREATIF MODERN YANG UNGGUL DALAM PRESTASI DAN MULIA DALAM BERAKHLAQ"
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Panel B: Misi, Sejarah & Tabel Identitas Satuan -->
+              <div class="gridora-ws-secondary-grid" id="wsPanelDetails">
+                <div class="gridora-ws-detail-card" id="wsCardMisi">
+                  <span class="gridora-card-kicker">01 &middot; MISI PENDIDIKAN</span>
+                  <h4 class="gridora-detail-heading">Langkah Nyata Pembelajaran &amp; Pembiasaan</h4>
+                  <ol class="gridora-misi-list" data-config="misiTeks">
+                    <li>Menumbuhkembangkan penghayatan dan pengamalan nilai-nilai keagamaan dalam kehidupan sehari-hari.</li>
+                    <li>Menyelenggarakan proses pembelajaran yang inovatif, kreatif, efektif, menyenangkan, dan berpusat pada murid.</li>
+                    <li>Mendorong dan memfasilitasi minat, bakat, serta potensi siswa melalui kegiatan akademik dan ekstrakurikuler.</li>
+                    <li>Membentuk karakter disiplin, sopan santun, gotong royong, dan cinta tanah air sesuai Profil Pelajar Pancasila.</li>
+                    <li>Menciptakan budaya sekolah yang bersih, sehat, rindang, ramah anak, dan peduli kelestarian lingkungan.</li>
+                  </ol>
+                </div>
+
+                <div class="gridora-ws-detail-card" id="wsCardIdentitas">
+                  <span class="gridora-card-kicker">02 &middot; SEJARAH &amp; IDENTITAS RESMI</span>
+                  <h4 class="gridora-detail-heading">Rekam Jejak Sejak 1960</h4>
+                  <p class="gridora-sejarah-copy" data-config="sejarahTeks">
+                    SDN Sumberejo 04 didirikan pada tahun 1960 sebagai bagian dari upaya mendukung pendidikan dasar di Kecamatan Ambulu khususnya Desa Sumberejo Dusun Krajan.
+                  </p>
+                  <table class="info-table gridora-info-table">
+                    <tbody>
+                      <tr>
+                        <th>Nama Satuan</th>
+                        <td data-config="namaSekolah">SDN SUMBEREJO 04 AMBULU</td>
+                      </tr>
+                      <tr>
+                        <th>Status / Akreditasi</th>
+                        <td>Negeri &middot; Terakreditasi <strong data-config="akreditasi">A</strong></td>
+                      </tr>
+                      <tr>
+                        <th>Jam Layanan</th>
+                        <td data-config="jamLayanan">Senin - Jumat, 07:00 - 13:00 WIB</td>
+                      </tr>
+                      <tr>
+                        <th>Alamat</th>
+                        <td data-config="alamat">Jl. Lapangan No. 88 Krajan Kidul, Sumberejo, Kec. Ambulu, Jember</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Subtle Horizontal Divider -->
+    <div class="cinematic-section-divider" aria-hidden="true">
+      <div class="divider-gold-aura"></div>
+      <div class="divider-gold-line"></div>
+      <div class="divider-gold-accent"><span class="divider-gold-gem"></span></div>
+    </div>
+
+    <!-- 6. INSIGHTS / PENGUMUMAN TERBARU SECTION -->
+    <section class="gridora-section gridora-section-white" id="pengumuman">
+      <div class="container">
+        <div class="gridora-split-header">
+          <div>
+            <span class="gridora-kicker-label">PUBLIKASI &amp;AGENDA</span>
+            <h2 class="gridora-split-title">
+              <span> Kabar &amp; Pengumuman Resmi.</span>
+              <span class="gridora-split-title-muted">Terhubung langsung dengan wali murid.</span>
+            </h2>
+          </div>
+          <div class="gridora-header-action pengumuman-header-controls">
+            <div class="pengumuman-header-arrows" role="group" aria-label="Geser kartu pengumuman">
+              <button type="button" class="btn-pengumuman-arrow" id="pengumumanHeaderPrev" data-swipe-dir="prev" aria-label="Geser pengumuman ke kiri">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="19" y1="12" x2="5" y2="12"></line>
+                  <polyline points="12 19 5 12 12 5"></polyline>
+                </svg>
+              </button>
+              <button type="button" class="btn-pengumuman-arrow" id="pengumumanHeaderNext" data-swipe-dir="next" aria-label="Geser pengumuman ke kanan">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </button>
+            </div>
+            <button type="button" class="btn-view-all-pengumuman" onclick="openAllPengumumanModal()">
+              <span>Semua Pengumuman</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"></polyline></svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="pengumuman-track-wrapper" id="pengumumanTrackWrapper">
+          <div class="pengumuman-edge-gradient pengumuman-edge-left" id="pengumumanEdgeLeft" aria-hidden="true"></div>
+          <div class="pengumuman-track-viewport" id="pengumumanViewport">
+            <div class="pengumuman-grid-modern" id="pengumumanContainer">
+              <!-- Dirender secara dinamis dari CMS oleh assets/js/main.js -->
+            </div>
+          </div>
+          <div class="pengumuman-edge-gradient pengumuman-edge-right" id="pengumumanEdgeRight" aria-hidden="true"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Modal Baca Selengkapnya Pengumuman (Shared Element Morph) -->
+    <div class="modal-overlay" id="modalPengumumanDetail" role="dialog" aria-modal="true" aria-label="Detail Berita dan Pengumuman" onclick="if(event.target===this) closePengumumanModal()">
+      <div class="modal-box morph-modal-box" id="modalPengumumanBox" style="max-width: 660px; text-align: left; position: relative; max-height: 90vh; overflow-y: auto;">
+        <button type="button" onclick="closePengumumanModal()" aria-label="Tutup detail pengumuman" style="position: absolute; top: 1rem; right: 1rem; background: var(--bg-page); border: 1px solid var(--border-color); width: 38px; height: 38px; border-radius: 50%; font-size: 1.1rem; cursor: pointer; display: flex; align-items: center; justify-content: center; color: var(--primary); font-weight: 700; z-index: 10;">✕</button>
+        <div id="modalPengumumanContent"></div>
+      </div>
+    </div>
+
+    <!-- Modal Semua Pengumuman -->
+    <div class="modal-overlay" id="modalAllPengumuman" role="dialog" aria-modal="true" aria-label="Daftar Semua Pengumuman" onclick="if(event.target===this) closeAllPengumumanModal()">
+      <div class="modal-box morph-modal-box" style="max-width: 880px; text-align: left; position: relative; max-height: 90vh; overflow-y: auto;">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem; padding-bottom: 1rem; border-bottom: 1px solid var(--border-color);">
+          <div>
+            <span class="gridora-card-kicker">ARSIP PUBLIKASI</span>
+            <h3 style="margin: 0; font-size: 1.35rem; color: var(--heading);">Semua Pengumuman Sekolah</h3>
+          </div>
+          <button type="button" onclick="closeAllPengumumanModal()" aria-label="Tutup daftar pengumuman" style="background: var(--bg-page); border: 1px solid var(--border-color); width: 38px; height: 38px; border-radius: 50%; font-size: 1.1rem; cursor: pointer; font-weight: 700; color: var(--primary);">✕</button>
+        </div>
+        <div id="modalAllPengumumanList" style="display: grid; gap: 1rem;"></div>
+      </div>
+    </div>
+
+    <!-- Subtle Horizontal Divider with Gold Gradient Effect -->
+    <div class="cinematic-section-divider" aria-hidden="true">
+      <div class="divider-gold-aura"></div>
+      <div class="divider-gold-line"></div>
+      <div class="divider-gold-accent"><span class="divider-gold-gem"></span></div>
+    </div>
+
+    <!-- 7. FASILITAS & SARANA PRASARANA (HORIZONTAL SCROLLING GALLERY) -->
+    <section class="gridora-section fasilitas-horizontal-section" id="fasilitas">
+      <div class="container">
+        <div class="gridora-split-header">
+          <div>
+            <span class="gridora-kicker-label">INFRASTRUKTUR PENDIDIKAN</span>
+            <h2 class="gridora-split-title">
+              <span>Fasilitas &amp; Ruang Belajar.</span>
+              <span class="gridora-split-title-muted">Dirancang aman, sehat, dan representatif.</span>
+            </h2>
+          </div>
+          <div class="gridora-header-action fasilitas-header-controls">
+            <div class="fasilitas-scroll-progress" aria-hidden="true">
+              <div class="fasilitas-scroll-progress-fill" id="fasilitasScrollProgressFill"></div>
+            </div>
+            <div class="pengumuman-header-arrows" role="group" aria-label="Navigasi galeri fasilitas">
+              <button type="button" class="btn-pengumuman-arrow" id="fasilitasPrevBtn" aria-label="Fasilitas sebelumnya">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="19" y1="12" x2="5" y2="12"></line>
+                  <polyline points="12 19 5 12 12 5"></polyline>
+                </svg>
+              </button>
+              <button type="button" class="btn-pengumuman-arrow" id="fasilitasNextBtn" aria-label="Fasilitas berikutnya">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="fasilitas-h-viewport" id="fasilitasViewport" data-testid="fasilitas-horizontal-viewport">
+          <div class="card-grid tri-col fasilitas-h-track" id="fasilitasContainer">
+            <!-- Dirender secara dinamis dari CMS oleh assets/js/main.js -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Subtle Horizontal Divider with Gold Gradient Effect -->
+    <div class="cinematic-section-divider" aria-hidden="true">
+      <div class="divider-gold-aura"></div>
+      <div class="divider-gold-line"></div>
+      <div class="divider-gold-accent"><span class="divider-gold-gem"></span></div>
+    </div>
+
+    <!-- 8. DEWAN GURU & TENAGA KEPENDIDIKAN -->
+    <section class="gridora-section gridora-section-white" id="guru">
+      <div class="container">
+        <div class="gridora-split-header">
+          <div>
+            <span class="gridora-kicker-label">PENDIDIK &amp; KEPENDIDIKAN</span>
+            <h2 class="gridora-split-title">
+              <span>Dibimbing oleh pendidik yang mengajar dengan hati.</span>
+            </h2>
+          </div>
+          <div class="gridora-header-action">
+            <a href="#guru" class="gridora-link-arrow" onclick="if(window.setGuruCategoryFilter){window.setGuruCategoryFilter('semua');}">Direktori Lengkap Guru &rarr;</a>
+          </div>
+        </div>
+
+        <div class="guru-directory-shell" id="guruContainer">
+          <div style="text-align: center; color: var(--muted-text); padding: 2.5rem;">
+            Memuat data dewan pendidik...
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- [4. KARTU MORPH MENJADI DETAIL] Modal Detail Profil Guru & Tenaga Kependidikan -->
+    <div class="modal-overlay" id="modalGuruDetail" role="dialog" aria-modal="true" aria-label="Detail Profil Pendidik" onclick="if(event.target===this) closeGuruDetailModal()">
+      <div class="modal-box morph-modal-box" id="modalGuruBox" style="max-width: 560px; text-align: left; position: relative; max-height: 90vh; overflow-y: auto;">
+        <button type="button" onclick="closeGuruDetailModal()" aria-label="Tutup detail profil pendidik" style="position: absolute; top: 1rem; right: 1rem; background: var(--bg-page); border: 1px solid var(--border-color); width: 38px; height: 38px; border-radius: 50%; font-size: 1.1rem; cursor: pointer; display: flex; align-items: center; justify-content: center; color: var(--primary); font-weight: 700; z-index: 10;">✕</button>
+        <div id="modalGuruDetailContent"></div>
+      </div>
+    </div>
+
+    <!-- Subtle Horizontal Divider with Gold Gradient Effect -->
+    <div class="cinematic-section-divider" aria-hidden="true">
+      <div class="divider-gold-aura"></div>
+      <div class="divider-gold-line"></div>
+      <div class="divider-gold-accent"><span class="divider-gold-gem"></span></div>
+    </div>
+
+    <!-- 9. GALERI KEGIATAN SEKOLAH (MASONRY-STYLE LAYOUT + CLIP-PATH MORPH) -->
+    <section class="gridora-section" id="galeri">
+      <div class="container">
+        <div class="gridora-split-header">
+          <div>
+            <span class="gridora-kicker-label">DOKUMENTASI VISUAL</span>
+            <h2 class="gridora-split-title">
+              <span>Momen Kegiatan &amp; Prestasi.</span>
+              <span class="gridora-split-title-muted">Potret keseharian dan kebersamaan di SDN Sumberejo 04.</span>
+            </h2>
+          </div>
+          <div class="gridora-header-action galeri-header-action">
+            <span class="galeri-filter-btn active" style="pointer-events: none; display: inline-flex; align-items: center; gap: 0.45rem;">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><rect x="3" y="3" width="7" height="9" rx="1.5"></rect><rect x="14" y="3" width="7" height="5" rx="1.5"></rect><rect x="14" y="12" width="7" height="9" rx="1.5"></rect><rect x="3" y="16" width="7" height="5" rx="1.5"></rect></svg>
+              Tata Letak Masonry
+            </span>
+          </div>
+        </div>
+
+        <div class="galeri-grid galeri-masonry" id="galeriContainer">
+          <!-- Initial SSR/Static Masonry Cards (Hydrated & Synchronized with CMS) -->
+          <article class="galeri-card is-revealed" data-galeri-id="gal-1" onclick="openGaleriLightbox('gal-1', this)" tabindex="0" role="button" aria-label="Lihat foto Kegiatan Akademik &amp; Ekosistem Belajar SDN Sumberejo 04">
+            <img src="assets/aistudio/image_65df5734.png" alt="Kegiatan Akademik &amp; Ekosistem Belajar SDN Sumberejo 04" loading="lazy">
+            <span class="galeri-zoom-badge" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg></span>
+            <div class="galeri-overlay">
+              <span class="galeri-tag">Kampus Asri</span>
+              <h3 class="galeri-title">Gedung &amp; Lingkungan Belajar SDN Sumberejo 04 Ambulu</h3>
+              <span class="galeri-date">📅 28 Oktober 2026</span>
+            </div>
+          </article>
+          <article class="galeri-card is-revealed" data-galeri-id="gal-2" onclick="openGaleriLightbox('gal-2', this)" tabindex="0" role="button" aria-label="Lihat foto Gotong Royong &amp; Perawatan Taman TOGA Sekolah">
+            <img src="assets/img/school-garden.jpg" alt="Gotong Royong &amp; Perawatan Taman TOGA Sekolah" loading="lazy">
+            <span class="galeri-zoom-badge" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg></span>
+            <div class="galeri-overlay">
+              <span class="galeri-tag">Karakter &amp; Lingkungan</span>
+              <h3 class="galeri-title">Gotong Royong &amp; Perawatan Taman TOGA Sekolah</h3>
+              <span class="galeri-date">📅 26 Oktober 2026</span>
+            </div>
+          </article>
+          <article class="galeri-card is-revealed" data-galeri-id="gal-3" onclick="openGaleriLightbox('gal-3', this)" tabindex="0" role="button" aria-label="Lihat foto Kegiatan Literasi &amp; Eksperimen Sains di Kelas">
+            <img src="assets/img/school-literacy.jpg" alt="Kegiatan Literasi &amp; Eksperimen Sains di Kelas" loading="lazy">
+            <span class="galeri-zoom-badge" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg></span>
+            <div class="galeri-overlay">
+              <span class="galeri-tag">Akademik &amp; Literasi</span>
+              <h3 class="galeri-title">Gerakan Literasi Pagi &amp; Pembelajaran Aktif</h3>
+              <span class="galeri-date">📅 25 Oktober 2026</span>
+            </div>
+          </article>
+          <article class="galeri-card is-revealed" data-galeri-id="gal-4" onclick="openGaleriLightbox('gal-4', this)" tabindex="0" role="button" aria-label="Lihat foto Latihan Pramuka &amp; Kepemimpinan Siswa">
+            <img src="assets/img/school-scouts.jpg" alt="Latihan Pramuka &amp; Kepemimpinan Siswa" loading="lazy">
+            <span class="galeri-zoom-badge" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg></span>
+            <div class="galeri-overlay">
+              <span class="galeri-tag">Ekstrakurikuler</span>
+              <h3 class="galeri-title">Latihan Pramuka Siaga &amp; Penggalang</h3>
+              <span class="galeri-date">📅 24 Oktober 2026</span>
+            </div>
+          </article>
+          <article class="galeri-card is-revealed" data-galeri-id="gal-5" onclick="openGaleriLightbox('gal-5', this)" tabindex="0" role="button" aria-label="Lihat foto Ekstrakurikuler Seni &amp; Kreativitas Siswa">
+            <img src="assets/img/school-creative.jpg" alt="Ekstrakurikuler Seni &amp; Kreativitas Siswa" loading="lazy">
+            <span class="galeri-zoom-badge" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg></span>
+            <div class="galeri-overlay">
+              <span class="galeri-tag">Seni &amp; Bakat</span>
+              <h3 class="galeri-title">Ekstrakurikuler Seni Budaya &amp; Keterampilan</h3>
+              <span class="galeri-date">📅 22 Oktober 2026</span>
+            </div>
+          </article>
+          <article class="galeri-card is-revealed" data-galeri-id="gal-6" onclick="openGaleriLightbox('gal-6', this)" tabindex="0" role="button" aria-label="Lihat foto Suasana Senja &amp; Malam Karakter Kampus">
+            <img src="assets/aistudio/image_e537deb1.png" alt="Suasana Senja &amp; Malam Karakter SDN Sumberejo 04" loading="lazy">
+            <span class="galeri-zoom-badge" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg></span>
+            <div class="galeri-overlay">
+              <span class="galeri-tag">Malam Karakter</span>
+              <h3 class="galeri-title">Suasana Kampus Ramah Anak SDN Sumberejo 04</h3>
+              <span class="galeri-date">📅 20 Oktober 2026</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lightbox Modal Galeri (Shared Element Morph) -->
+    <div class="modal-overlay" id="modalGaleriLightbox" role="dialog" aria-modal="true" aria-label="Detail Foto Galeri Kegiatan" onclick="if(event.target===this) closeGaleriLightbox()">
+      <div class="modal-box morph-modal-box" id="modalGaleriBox" style="max-width: 780px; padding: 1.25rem; text-align: left; position: relative;">
+        <button type="button" onclick="closeGaleriLightbox()" aria-label="Tutup pratinjau foto" style="position: absolute; top: 1.75rem; right: 1.75rem; z-index: 5; background: rgba(14, 26, 18, 0.85); color: #FFFFFF; border: 1px solid rgba(255,255,255,0.25); width: 38px; height: 38px; border-radius: 50%; font-size: 1.1rem; cursor: pointer; display: flex; align-items: center; justify-content: center; font-weight: 700;">✕</button>
+        <div id="modalGaleriLightboxContent"></div>
+      </div>
+    </div>
+
+    <!-- Subtle Horizontal Divider with Gold Gradient Effect -->
+    <div class="cinematic-section-divider" aria-hidden="true">
+      <div class="divider-gold-aura"></div>
+      <div class="divider-gold-line"></div>
+      <div class="divider-gold-accent"><span class="divider-gold-gem"></span></div>
+    </div>
+
+    <!-- 10. HOW IT WORKS / INFORMASI SPMB (PENERIMAAN MURID BARU) -->
+    <section class="gridora-section gridora-section-white" id="spmb">
+      <div class="container">
+        <div class="gridora-split-header">
+          <div>
+            <span class="gridora-kicker-label">PENERIMAAN MURID BARU (SPMB)</span>
+            <h2 class="gridora-split-title">
+              <span>Terdaftar dalam empat langkah mudah, bukan antrean panjang.</span>
+            </h2>
+          </div>
+          <div class="gridora-header-action">
+            <button type="button" class="btn-gridora-pill" data-cta-morph="spmb" onclick="openSpmbModal(this)">Formulir SPMB Online &rarr;</button>
+          </div>
+        </div>
+
+        <!-- Worldline Quick Action Search/Register Bar -->
+        <div class="wl-cta-search-shell">
+          <div class="wl-kicker-tag" style="margin-bottom: 0;">
+            <span aria-hidden="true">✦</span>
+            <span>Pendaftaran &amp; Cek Status Cepat</span>
+          </div>
+          <h3 class="wl-cta-search-title">Masukkan Nomor Pendaftaran atau NIK untuk cek status, atau langsung daftar baru</h3>
+          <form class="wl-cta-search-bar" onsubmit="handleWorldlineQuickBar(event, 'wlSpmbQuickInput')">
+            <input type="text" id="wlSpmbQuickInput" placeholder="Ketik SPMB-2027-0001 / NIK 16 digit (atau kosongkan untuk daftar baru)" aria-label="Nomor Pendaftaran atau NIK Calon Siswa">
+            <button type="submit" class="wl-btn-primary">
+              <span class="wl-btn-sweep-inner">
+                <span class="wl-btn-sweep-track">
+                  <span>Lanjutkan &rarr;</span>
+                  <span aria-hidden="true">Lanjutkan &rarr;</span>
+                </span>
+              </span>
+            </button>
+          </form>
+        </div>
+
+        <!-- Status Pendaftaran Live dari CMS -->
+        <div id="spmbStatusAlert" class="spmb-status-badge alert alert-info" style="margin: 0 0 2.25rem 0;">
+          <strong>Status Pendaftaran:</strong> Memeriksa jadwal pembukaan SPMB dari sistem...
+        </div>
+
+        <div class="gridora-bento-tri" style="margin-bottom: 2.5rem;">
+          <div class="gridora-bento-card">
+            <span class="gridora-card-kicker">JADWAL RESMI</span>
+            <h3>Periode Pendaftaran</h3>
+            <p style="margin-bottom: 0.5rem;">Pendaftaran Online &amp; Offline dibuka pada:</p>
+            <div class="gridora-highlight-stat">
+              <span data-config="spmbMulai">10 Januari 2027</span> &ndash; <span data-config="spmbSelesai">31 Januari 2027</span>
+            </div>
+            <p style="font-size: 0.86rem; color: var(--muted-text); margin: 0;">Verifikasi berkas dilayani pada jam kerja pukul 08:00 – 12:00 WIB.</p>
+          </div>
+
+          <div class="gridora-bento-card">
+            <span class="gridora-card-kicker">TRANSPARANSI BIAYA</span>
+            <h3>Biaya Pendaftaran</h3>
+            <p style="margin-bottom: 0.5rem;">Seluruh proses formulir &amp; seleksi:</p>
+            <div class="gridora-highlight-stat" data-config="biayaPendaftaran">
+              Gratis (Bebas Biaya)
+            </div>
+            <p style="font-size: 0.86rem; color: var(--muted-text); margin: 0;">SDN Sumberejo 04 Ambulu tidak memungut biaya pendaftaran dalam bentuk apa pun.</p>
+          </div>
+
+          <div class="gridora-bento-card">
+            <span class="gridora-card-kicker">DOKUMEN PERSYARATAN</span>
+            <h3>Berkas Utama</h3>
+            <ul class="gridora-clean-list">
+              <li>Usia prioritas <strong>7 tahun</strong> (minimal 6 tahun pada 1 Juli).</li>
+              <li>Scan / Foto <strong>Kartu Keluarga (KK)</strong> asli.</li>
+              <li>Scan / Foto <strong>Akta Kelahiran</strong> asli.</li>
+              <li>Ijazah / Surat Keterangan TK (jika ada).</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- 4 Langkah Pendaftaran (Gridora Step Cards) -->
+        <div class="steps-grid" style="margin-bottom: 3rem;">
+          <div class="step-item">
+            <div class="step-number">01</div>
+            <h3>Siapkan Dokumen</h3>
+            <p style="margin: 0; font-size: 0.9rem;">Siapkan foto atau scan Kartu Keluarga (KK) dan Akta Kelahiran yang jelas (maksimal 2 MB).</p>
+          </div>
+          <div class="step-item">
+            <div class="step-number">02</div>
+            <h3>Isi Formulir Online</h3>
+            <p style="margin: 0; font-size: 0.9rem;">Lengkapi biodata calon murid dan orang tua/wali pada <button type="button" onclick="openSpmbModal(this)" style="background: none; border: none; padding: 0; font-weight: 700; color: var(--primary, #0B1F3A); cursor: pointer; text-decoration: underline;">Formulir SPMB Online</button>.</p>
+          </div>
+          <div class="step-item">
+            <div class="step-number">03</div>
+            <h3>Simpan Nomor Bukti</h3>
+            <p style="margin: 0; font-size: 0.9rem;">Salin atau cetak <strong>Nomor Pendaftaran</strong> resmi yang terbit otomatis setelah mengirim formulir.</p>
+          </div>
+          <div class="step-item">
+            <div class="step-number">04</div>
+            <h3>Verifikasi &amp; Pengumuman</h3>
+            <p style="margin: 0; font-size: 0.9rem;">Panitia memverifikasi berkas dan menyampaikan hasil seleksi melalui portal &amp; WhatsApp.</p>
+          </div>
+        </div>
+
+        <!-- Smooth Interactive FAQ Accordion (React + GSAP) -->
+        <div id="gridoraFaqAccordionRoot"></div>
+
+        <!-- Gridora Conversion Banner -->
+        <div class="cta-banner gridora-cta-banner">
+          <div class="gridora-cta-content">
+            <span class="gridora-dark-kicker">LANGKAH AWAL MASA DEPAN ANAK</span>
+            <h2>Daftarkan putra-putri Anda dalam 5 menit dari rumah.</h2>
+            <p>Proses pendaftaran daring yang tenang, transparan, dan terintegrasi langsung dengan panitia SPMB SDN Sumberejo 04 Ambulu.</p>
+          </div>
+          <div class="gridora-cta-actions">
+            <button type="button" class="btn-gridora-light morph-cta-register" onclick="openSpmbModal(this)">
+              <span>Isi Formulir Pendaftaran Online</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </button>
+            <button type="button" class="btn-gridora-outline-light" data-cta-morph="cek-status" onclick="openCekStatusModal(this)">Cek Status Pendaftaran</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Modal Formulir Pendaftaran SPMB Online -->
+    <div class="modal-overlay" id="modalSpmbRegister" role="dialog" aria-modal="true" aria-label="Formulir Pendaftaran SPMB Online" onclick="if(event.target===this) closeSpmbModal()">
+      <div class="modal-box morph-modal-box" id="modalSpmbBox" style="max-width: 740px; text-align: left; position: relative; max-height: 90vh; overflow-y: auto;">
+        <button type="button" onclick="closeSpmbModal()" aria-label="Tutup formulir pendaftaran" style="position: absolute; top: 1rem; right: 1rem; background: var(--bg-page); border: 1px solid var(--border-color); width: 38px; height: 38px; border-radius: 50%; font-size: 1.1rem; cursor: pointer; display: flex; align-items: center; justify-content: center; color: var(--primary); font-weight: 700; z-index: 10;">✕</button>
+
+        <div style="margin-bottom: 1.5rem; padding-bottom: 1rem; border-bottom: 1px solid var(--border-color);">
+          <span class="gridora-card-kicker">PENDAFTARAN DARING</span>
+          <h3 style="margin: 0; font-size: 1.35rem; color: var(--heading);">Formulir Pendaftaran SPMB Online</h3>
+          <p style="margin: 0.25rem 0 0; font-size: 0.88rem; color: var(--muted-text);">Isi data calon peserta didik sesuai Akta Kelahiran dan Kartu Keluarga (KK).</p>
+        </div>
+
+        <!-- Kotak Peringatan / Error Form -->
+        <div id="formAlertContainer" class="alert" style="display: none; margin-bottom: 1.25rem;"></div>
+
+        <form id="spmbForm" novalidate>
+          <!-- Honeypot anti-spam -->
+          <div class="hp-field" aria-hidden="true" style="display: none;">
+            <label for="honeypot">Jangan diisi jika Anda manusia</label>
+            <input type="text" id="honeypot" name="honeypot" tabindex="-1" autocomplete="off">
+          </div>
+
+          <!-- BAGIAN A: DATA CALON MURID -->
+          <h4 class="form-section-title" style="font-size: 1.05rem; color: var(--primary); margin: 1rem 0 0.75rem;">A. Data Calon Peserta Didik</h4>
+
+          <div class="form-group" style="margin-bottom: 1rem;">
+            <label for="namaMurid" class="form-label" style="display: block; font-weight: 600; margin-bottom: 0.35rem;">Nama Lengkap Calon Murid <span class="required" style="color: var(--danger, #DC2626);">*</span></label>
+            <input type="text" id="namaMurid" name="namaMurid" class="form-control" placeholder="Sesuai Akta Kelahiran (Contoh: Ahmad Fauzan)" required maxlength="100">
+            <div class="invalid-feedback">Nama lengkap calon murid wajib diisi.</div>
+          </div>
+
+          <div class="form-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; margin-bottom: 1rem;">
+            <div class="form-group">
+              <label for="nik" class="form-label" style="display: block; font-weight: 600; margin-bottom: 0.35rem;">NIK Calon Murid (16 Digit) <span class="required" style="color: var(--danger, #DC2626);">*</span></label>
+              <input type="text" id="nik" name="nik" class="form-control" placeholder="3509xxxxxxxxxxxx" inputmode="numeric" maxlength="16" required>
+              <span class="form-hint" style="font-size: 0.78rem; color: var(--muted-text);">Lihat pada Kartu Keluarga (KK).</span>
+              <div class="invalid-feedback">NIK harus tepat 16 digit angka.</div>
+            </div>
+
+            <div class="form-group">
+              <label for="jenisKelamin" class="form-label" style="display: block; font-weight: 600; margin-bottom: 0.35rem;">Jenis Kelamin <span class="required" style="color: var(--danger, #DC2626);">*</span></label>
+              <select id="jenisKelamin" name="jenisKelamin" class="form-control" required>
+                <option value="">-- Pilih Jenis Kelamin --</option>
+                <option value="Laki-laki">Laki-laki</option>
+                <option value="Perempuan">Perempuan</option>
+              </select>
+              <div class="invalid-feedback">Pilih jenis kelamin calon murid.</div>
+            </div>
+          </div>
+
+          <div class="form-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; margin-bottom: 1rem;">
+            <div class="form-group">
+              <label for="tempatLahir" class="form-label" style="display: block; font-weight: 600; margin-bottom: 0.35rem;">Tempat Lahir <span class="required" style="color: var(--danger, #DC2626);">*</span></label>
+              <input type="text" id="tempatLahir" name="tempatLahir" class="form-control" placeholder="Contoh: Jember" required maxlength="60">
+              <div class="invalid-feedback">Tempat lahir wajib diisi.</div>
+            </div>
+
+            <div class="form-group">
+              <label for="tanggalLahir" class="form-label" style="display: block; font-weight: 600; margin-bottom: 0.35rem;">Tanggal Lahir <span class="required" style="color: var(--danger, #DC2626);">*</span></label>
+              <input type="date" id="tanggalLahir" name="tanggalLahir" class="form-control" required>
+              <div class="invalid-feedback">Pilih tanggal lahir yang valid.</div>
+            </div>
+          </div>
+
+          <div class="form-group" style="margin-bottom: 1.25rem;">
+            <label for="asalTk" class="form-label" style="display: block; font-weight: 600; margin-bottom: 0.35rem;">Asal TK / PAUD / RA (Opsional)</label>
+            <input type="text" id="asalTk" name="asalTk" class="form-control" placeholder="Contoh: TK Dharma Wanita Sumberejo (Kosongkan bila tidak dari TK)" maxlength="100">
+          </div>
+
+          <!-- BAGIAN B: DATA ORANG TUA / WALI -->
+          <h4 class="form-section-title" style="font-size: 1.05rem; color: var(--primary); margin: 1.25rem 0 0.75rem;">B. Data Orang Tua / Wali</h4>
+
+          <div class="form-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; margin-bottom: 1rem;">
+            <div class="form-group">
+              <label for="namaOrtu" class="form-label" style="display: block; font-weight: 600; margin-bottom: 0.35rem;">Nama Lengkap Ayah / Ibu / Wali <span class="required" style="color: var(--danger, #DC2626);">*</span></label>
+              <input type="text" id="namaOrtu" name="namaOrtu" class="form-control" placeholder="Nama orang tua/wali" required maxlength="100">
+              <div class="invalid-feedback">Nama orang tua/wali wajib diisi.</div>
+            </div>
+
+            <div class="form-group">
+              <label for="nikOrtu" class="form-label" style="display: block; font-weight: 600; margin-bottom: 0.35rem;">NIK Orang Tua / Wali (16 Digit) <span class="required" style="color: var(--danger, #DC2626);">*</span></label>
+              <input type="text" id="nikOrtu" name="nikOrtu" class="form-control" placeholder="3509xxxxxxxxxxxx" inputmode="numeric" maxlength="16" required>
+              <div class="invalid-feedback">NIK orang tua/wali harus tepat 16 digit angka.</div>
+            </div>
+          </div>
+
+          <div class="form-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; margin-bottom: 1rem;">
+            <div class="form-group">
+              <label for="hp" class="form-label" style="display: block; font-weight: 600; margin-bottom: 0.35rem;">Nomor WhatsApp Aktif <span class="required" style="color: var(--danger, #DC2626);">*</span></label>
+              <input type="tel" id="hp" name="hp" class="form-control" placeholder="Contoh: 081234567890" inputmode="tel" maxlength="14" required>
+              <div class="invalid-feedback">Nomor WhatsApp harus valid (10-14 digit).</div>
+            </div>
+
+            <div class="form-group">
+              <label for="email" class="form-label" style="display: block; font-weight: 600; margin-bottom: 0.35rem;">Alamat Email (Opsional)</label>
+              <input type="email" id="email" name="email" class="form-control" placeholder="contoh@gmail.com">
+            </div>
+          </div>
+
+          <div class="form-group" style="margin-bottom: 1.25rem;">
+            <label for="alamat" class="form-label" style="display: block; font-weight: 600; margin-bottom: 0.35rem;">Alamat Domisili Lengkap <span class="required" style="color: var(--danger, #DC2626);">*</span></label>
+            <textarea id="alamat" name="alamat" rows="2" class="form-control" placeholder="Dusun, RT/RW, Desa, Kecamatan" required maxlength="250"></textarea>
+            <div class="invalid-feedback">Alamat domisili wajib diisi.</div>
+          </div>
+
+          <!-- BAGIAN C: UNGGAH BERKAS PERSYARATAN -->
+          <h4 class="form-section-title" style="font-size: 1.05rem; color: var(--primary); margin: 1.25rem 0 0.75rem;">C. Unggah Berkas Persyaratan</h4>
+
+          <div class="form-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; margin-bottom: 1.25rem;">
+            <div class="form-group">
+              <label for="inputKk" class="form-label" style="display: block; font-weight: 600; margin-bottom: 0.35rem;">1. Scan / Foto Kartu Keluarga (KK) <span class="required" style="color: var(--danger, #DC2626);">*</span></label>
+              <div class="file-upload-box" onclick="document.getElementById('inputKk').click()" style="border: 2px dashed var(--border-color); padding: 1.25rem; border-radius: var(--radius-md); text-align: center; cursor: pointer; background: var(--bg-page);">
+                <div style="font-size: 1.75rem; margin-bottom: 0.25rem;">📄</div>
+                <div style="font-weight: 700; font-size: 0.88rem; color: var(--primary);">Pilih Berkas KK</div>
+                <span class="form-hint" style="font-size: 0.75rem; color: var(--muted-text);">JPG, PNG, atau PDF (Maks. 2 MB)</span>
+                <input type="file" id="inputKk" accept=".jpg,.jpeg,.png,.pdf" style="display: none;" required>
+                <div id="statusKk" style="margin-top: 0.5rem; font-size: 0.82rem; font-weight: 600;"></div>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="inputAkta" class="form-label" style="display: block; font-weight: 600; margin-bottom: 0.35rem;">2. Scan / Foto Akta Kelahiran <span class="required" style="color: var(--danger, #DC2626);">*</span></label>
+              <div class="file-upload-box" onclick="document.getElementById('inputAkta').click()" style="border: 2px dashed var(--border-color); padding: 1.25rem; border-radius: var(--radius-md); text-align: center; cursor: pointer; background: var(--bg-page);">
+                <div style="font-size: 1.75rem; margin-bottom: 0.25rem;">👶</div>
+                <div style="font-weight: 700; font-size: 0.88rem; color: var(--primary);">Pilih Berkas Akta</div>
+                <span class="form-hint" style="font-size: 0.75rem; color: var(--muted-text);">JPG, PNG, atau PDF (Maks. 2 MB)</span>
+                <input type="file" id="inputAkta" accept=".jpg,.jpeg,.png,.pdf" style="display: none;" required>
+                <div id="statusAkta" style="margin-top: 0.5rem; font-size: 0.82rem; font-weight: 600;"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- BAGIAN D: PERSETUJUAN -->
+          <div class="form-group" style="background: var(--bg-page); padding: 1rem; border-radius: var(--radius-md); border: 1px solid var(--border-color); margin-bottom: 1.5rem;">
+            <label style="display: flex; gap: 0.75rem; align-items: flex-start; cursor: pointer; font-size: 0.88rem;">
+              <input type="checkbox" id="setujuData" name="setujuData" style="margin-top: 0.2rem; width: 18px; height: 18px;" required>
+              <span>Saya menyatakan bahwa seluruh data dan dokumen yang diunggah adalah <strong>benar dan dapat dipertanggungjawabkan</strong> untuk seleksi SPMB SDN Sumberejo 04 Ambulu. <span class="required" style="color: var(--danger, #DC2626);">*</span></span>
+            </label>
+          </div>
+
+          <div>
+            <button type="submit" id="btnSubmitDaftar" class="btn-gridora-pill" style="width: 100%; justify-content: center; padding: 0.9rem; font-size: 1rem; cursor: pointer;">
+              Kirim Formulir Pendaftaran SPMB &rarr;
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- Modal Konfirmasi Pendaftaran Berhasil (Morph dari Form + Animasi Lingkaran ke Centang) -->
+    <div class="modal-overlay" id="successModal" role="dialog" aria-modal="true" aria-label="Konfirmasi Pendaftaran Berhasil" onclick="if(event.target===this) closeSpmbSuccessModal()">
+      <div class="modal-box morph-modal-box" id="modalSuccessBox" style="text-align: center; max-width: 520px; position: relative;">
+        <button type="button" onclick="closeSpmbSuccessModal()" aria-label="Tutup konfirmasi" style="position: absolute; top: 1rem; right: 1rem; background: var(--bg-page); border: 1px solid var(--border-color); width: 34px; height: 34px; border-radius: 50%; font-size: 1rem; cursor: pointer; display: flex; align-items: center; justify-content: center; color: var(--primary); font-weight: 700;">✕</button>
+        <div class="morph-success-badge" aria-hidden="true">
+          <svg class="morph-check-svg" viewBox="0 0 52 52">
+            <circle class="morph-check-circle" cx="26" cy="26" r="24" fill="none" />
+            <path class="morph-check-path" fill="none" d="M14.5 27.2 l7.8 7.8 l15.4 -15.4" />
+          </svg>
+        </div>
+        <h3 style="color: var(--primary); font-size: 1.35rem; margin: 0 0 0.5rem;">Pendaftaran Berhasil Dikirim!</h3>
+        <p style="font-size: 0.9rem; color: var(--muted-text); margin-bottom: 1.25rem;">Data calon peserta didik telah tercatat di sistem SPMB SDN Sumberejo 04 Ambulu. Simpan nomor pendaftaran resmi Anda:</p>
+
+        <div class="reg-number-box" id="modalNomorPendaftaran" style="font-family: var(--font-display); font-weight: 800; font-size: 1.5rem; letter-spacing: 0.05em; background: #F1F5F9; padding: 0.75rem; border-radius: 8px; color: var(--primary); margin-bottom: 0.85rem;">SPMB-2027-0001</div>
+
+        <button type="button" id="btnSalinNomor" class="btn-gridora-outline-light" style="color: var(--primary); border-color: var(--primary); margin-bottom: 1rem;">
+          Salin Nomor
+        </button>
+
+        <div id="modalDataRingkas" style="font-size: 0.85rem; text-align: left; background: var(--bg-page); padding: 0.75rem; border-radius: 8px; margin-bottom: 1.25rem;"></div>
+
+        <div style="display: flex; gap: 0.75rem; justify-content: center;">
+          <button type="button" onclick="window.print()" class="btn-gridora-outline-light" style="color: var(--primary); border-color: var(--primary);">🖨️ Cetak Bukti</button>
+          <button type="button" id="btnTutupModal" onclick="closeSpmbSuccessModal()" class="btn-gridora-pill" style="cursor: pointer;">Selesai</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal Cek Status Pendaftaran SPMB -->
+    <div class="modal-overlay" id="modalCekStatusSpmb" role="dialog" aria-modal="true" aria-label="Cek Status Pendaftaran SPMB" onclick="if(event.target===this) closeCekStatusModal()">
+      <div class="modal-box morph-modal-box" style="max-width: 560px; text-align: left; position: relative;">
+        <button type="button" onclick="closeCekStatusModal()" aria-label="Tutup cek status" style="position: absolute; top: 1rem; right: 1rem; background: var(--bg-page); border: 1px solid var(--border-color); width: 38px; height: 38px; border-radius: 50%; font-size: 1.1rem; cursor: pointer; display: flex; align-items: center; justify-content: center; color: var(--primary); font-weight: 700;">✕</button>
+
+        <div style="margin-bottom: 1.25rem; padding-bottom: 0.75rem; border-bottom: 1px solid var(--border-color);">
+          <span class="gridora-card-kicker">STATUS SELEKSI</span>
+          <h3 style="margin: 0; font-size: 1.35rem; color: var(--heading);">Cek Status Pendaftaran SPMB</h3>
+          <p style="margin: 0.25rem 0 0; font-size: 0.88rem; color: var(--muted-text);">Masukkan Nomor Pendaftaran (contoh: SPMB-2027-0001) atau 16 digit NIK calon murid.</p>
+        </div>
+
+        <form id="formCekStatus" onsubmit="handleCekStatusSubmit(event)">
+          <div class="form-group" style="margin-bottom: 1rem;">
+            <label for="inputCekQuery" class="form-label" style="display: block; font-weight: 600; margin-bottom: 0.35rem;">Nomor Pendaftaran / NIK Siswa</label>
+            <input type="text" id="inputCekQuery" class="form-control" placeholder="Contoh: SPMB-2027-0001 atau NIK 16 digit" required>
+          </div>
+          <button type="submit" id="btnCariStatus" class="btn-gridora-pill" style="width: 100%; justify-content: center; padding: 0.85rem; font-size: 0.95rem; cursor: pointer;">
+            Periksa Status Sekarang &rarr;
+          </button>
+        </form>
+
+        <div id="hasilCekStatus" style="margin-top: 1.25rem;"></div>
+      </div>
+    </div>
+
+    <!-- Subtle Horizontal Divider with Gold Gradient Effect -->
+    <div class="cinematic-section-divider" aria-hidden="true">
+      <div class="divider-gold-aura"></div>
+      <div class="divider-gold-line"></div>
+      <div class="divider-gold-accent"><span class="divider-gold-gem"></span></div>
+    </div>
+
+    <!-- 11. KONTAK & LOKASI SEKOLAH -->
+    <section class="gridora-section" id="kontak">
+      <div class="container">
+        <div class="gridora-split-header">
+          <div>
+            <span class="gridora-kicker-label">KUNJUNGAN &amp; KOMUNIKASI</span>
+            <h2 class="gridora-split-title">
+              <span>Hubungi &amp; Kunjungi Kampus Kami.</span>
+              <span class="gridora-split-title-muted">Terbuka untuk konsultasi orang tua/wali murid.</span>
+            </h2>
+          </div>
+        </div>
+
+        <div class="gridora-contact-layout">
+          <div class="gridora-contact-cards">
+            <div class="gridora-bento-card">
+              <span class="gridora-card-kicker">LOKASI KAMPUS</span>
+              <h3>Alamat Sekolah</h3>
+              <p data-config="alamat" style="margin-bottom: 0;">Jl. Lapangan No. 88 Krajan Kidul, Desa Sumberejo, Kecamatan Ambulu, Kabupaten Jember, Jawa Timur</p>
+            </div>
+
+            <div class="gridora-bento-card">
+              <span class="gridora-card-kicker">WAKTU PELAYANAN</span>
+              <h3>Jam Layanan Kantor</h3>
+              <p data-config="jamLayanan" style="font-weight: 700; color: var(--primary); margin-bottom: 0.35rem;">Senin - Jumat, 07:00 - 13:00 WIB</p>
+              <p style="font-size: 0.86rem; color: var(--muted-text); margin: 0;">Sabtu, Minggu &amp; Hari Libur Nasional: Tutup</p>
+            </div>
+
+            <div class="gridora-bento-card">
+              <span class="gridora-card-kicker">LAYANAN CEPAT</span>
+              <h3>Saluran Komunikasi</h3>
+              <p style="margin-bottom: 1rem; font-size: 0.94rem;">
+                Telepon: <strong data-config="telepon">(0338) 123456</strong><br>
+                Email: <span data-config="email">sumbersdn@gmail.com</span>
+              </p>
+              <a href="https://wa.me/6281933775544" target="_blank" rel="noopener" class="btn-gridora-pill" data-config="whatsapp">
+                Chat WhatsApp Sekolah &rarr;
+              </a>
+            </div>
+          </div>
+
+          <!-- Peta Google Maps -->
+          <div class="gridora-map-frame">
+            <iframe
+              title="Peta Lokasi SDN Sumberejo 04 Ambulu"
+              data-config="mapEmbedUrl"
+              src="https://maps.google.com/maps?q=SDN+Sumberejo+04+Ambulu+Jember&t=&z=15&ie=UTF8&iwloc=&output=embed"
+              width="100%"
+              height="100%"
+              style="border: 0;"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Subtle Horizontal Divider with Gold Gradient Effect (Dark Transition) -->
+    <div class="cinematic-section-divider cinematic-divider-dark" aria-hidden="true">
+      <div class="divider-gold-aura"></div>
+      <div class="divider-gold-line"></div>
+      <div class="divider-gold-accent"><span class="divider-gold-gem"></span></div>
+    </div>
+
+  </main>
+
+  <!-- ==========================================
+       FLOATING WHATSAPP BUTTON
+       ========================================== -->
+  <a href="https://wa.me/6281933775544" class="float-wa" id="floatingWa" target="_blank" rel="noopener" aria-label="Hubungi kami melalui WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.299.144.35.49 1.199.534 1.286.044.087.073.188.014.303-.058.116-.087.188-.173.289l-.26.302c-.087.087-.179.182-.077.357.101.174.453.748.971 1.21.666.593 1.229.777 1.402.864.174.087.275.073.376-.044.101-.116.433-.506.549-.68.116-.174.232-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.073.045.419-.099.824z"/>
+      <path d="M12 2C6.477 2 2 6.477 2 12c0 1.891.524 3.662 1.435 5.176L2 22l4.981-1.396A9.957 9.957 0 0012 22c5.523 0 10-4.477 10-10S17.523 2 12 2zm0 18.062c-1.635 0-3.153-.483-4.428-1.314l-.317-.208-2.962.83.844-2.887-.229-.333A8.026 8.026 0 014 12c0-4.411 3.589-8 8-8s8 3.589 8 8-3.589 8.062-8 8.062z"/>
+    </svg>
+  </a>
+
+  <!-- ==========================================
+       WORLDLINE ROUNDED EMERALD FOOTER (#1E3A2F on #ECEEE8)
+       ========================================== -->
+  <div class="wl-footer-outer">
+    <footer class="site-footer gridora-footer wl-footer-card">
+      <div class="wl-footer-ambient-mesh" aria-hidden="true"></div>
+      <svg class="wl-topo-bg" viewBox="0 0 1440 520" fill="none" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M-80 120 C 300 10, 650 240, 1080 90 C 1280 20, 1410 70, 1520 130" stroke="#F5EFE6" stroke-opacity="0.06" stroke-width="1.5"/>
+        <path d="M-80 310 C 320 190, 680 420, 1120 270 C 1310 210, 1430 260, 1520 310" stroke="#F5EFE6" stroke-opacity="0.05" stroke-width="1.5"/>
+      </svg>
+
+      <div class="container">
+        <div class="wl-footer-top-row">
+          <div>
+            <div class="wl-footer-coord">
+              <span aria-hidden="true">◉</span>
+              <span>AMBULU · 8.35° S · 113.61° E</span>
+            </div>
+            <h3 style="font-family: var(--font-display); font-size: 1.55rem; color: #F5EFE6; margin: 0;">Cek Status SPMB atau Mulai Pendaftaran</h3>
+          </div>
+
+          <form class="wl-footer-quick-form" onsubmit="handleWorldlineQuickBar(event, 'footerQuickCekInput')">
+            <input type="text" id="footerQuickCekInput" placeholder="No. Pendaftaran / NIK (atau kosongkan utk daftar)" aria-label="Cek status SPMB atau daftar baru">
+            <button type="submit" class="wl-btn-primary">Cek / Daftar</button>
+          </form>
+        </div>
+
+        <!-- Bottom Console Cartridge Tools Dock (Melompat Masuk Satu per Satu ala Cartridge Konsol) -->
+        <div class="wl-cartridge-dock" id="wlConsoleCartridgeDock" role="group" aria-label="Perangkat Cepat Layanan Sekolah">
+          <button type="button" class="wl-cartridge-btn" onclick="openSpmbModal(this)">
+            <span class="wl-cartridge-slot" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+            </span>
+            <span>Formulir SPMB</span>
+          </button>
+
+          <button type="button" class="wl-cartridge-btn" data-cta-morph="cek-status" onclick="openCekStatusModal(this)">
+            <span class="wl-cartridge-slot" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            </span>
+            <span>Cek Status</span>
+          </button>
+
+          <a href="#alur-proses" class="wl-cartridge-btn">
+            <span class="wl-cartridge-slot" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+            </span>
+            <span>Alur Daftar</span>
+          </a>
+
+          <a href="#guru" class="wl-cartridge-btn">
+            <span class="wl-cartridge-slot" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </span>
+            <span>Dewan Guru</span>
+          </a>
+
+          <a href="#galeri" class="wl-cartridge-btn">
+            <span class="wl-cartridge-slot" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+            </span>
+            <span>Galeri Foto</span>
+          </a>
+
+          <a href="#kontak" class="wl-cartridge-btn">
+            <span class="wl-cartridge-slot" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </span>
+            <span>Lokasi Kampus</span>
+          </a>
+        </div>
+
+        <div class="footer-grid">
+          <div class="footer-col">
+            <div class="footer-brand">
+              <span class="wl-brand-badge" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+                  <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+                </svg>
+              </span>
+              <h4 data-config="namaSekolah" style="margin: 0; font-size: 1.08rem;">SDN SUMBEREJO 04 AMBULU</h4>
+            </div>
+            <p>Pendidikan dasar negeri unggulan di Kecamatan Ambulu, Kabupaten Jember. Membentuk generasi cerdas di kelas, santun di masyarakat, dan berprestasi tinggi.</p>
+          </div>
+
+          <div class="footer-col">
+            <h4>Profil &amp; Program</h4>
+            <ul class="footer-links">
+              <li><a href="#beranda">Beranda</a></li>
+              <li><a href="#alur-proses">Alur Pendaftaran</a></li>
+              <li><a href="#program">Peta Tumbuh &amp; Ekskul</a></li>
+              <li><a href="#profil">Profil &amp; Visi Misi</a></li>
+              <li><a href="#guru">Dewan Guru</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>Informasi &amp; Galeri</h4>
+            <ul class="footer-links">
+              <li><a href="#spmb">Jadwal &amp; Biaya SPMB</a></li>
+              <li><a href="#spmb" data-cta-morph="spmb" onclick="event.preventDefault(); openSpmbModal(this)">Formulir Pendaftaran Online</a></li>
+              <li><a href="#pengumuman">Pengumuman Resmi</a></li>
+              <li><a href="#fasilitas">Fasilitas Belajar</a></li>
+              <li><a href="#galeri">Galeri Kegiatan</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>Kontak Resmi</h4>
+            <p style="margin-bottom: 0.55rem;"><span data-config="alamat">Jl. Lapangan No. 88 Krajan Kidul, Sumberejo, Kec. Ambulu, Jember</span></p>
+            <p style="margin-bottom: 0.55rem;">Telp: <a href="tel:0338123456" data-config="telepon" style="color: #F5EFE6;">(0338) 123456</a></p>
+            <p style="margin-bottom: 0.55rem;">Email: <a href="mailto:sumbersdn@gmail.com" data-config="email" style="color: #F5EFE6;">sumbersdn@gmail.com</a></p>
+            <p style="margin-bottom: 0;"><span data-config="jamLayanan">Senin - Jumat, 07:00 - 13:00 WIB</span></p>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; 2026 <span data-config="namaSekolah">SDN Sumberejo 04 Ambulu</span>. Hak Cipta Dilindungi.</p>
+          <p style="display: inline-flex; align-items: center; gap: 0.65rem; flex-wrap: wrap;">
+            <span class="wl-footer-pill-badge">TERAKREDITASI A</span>
+            <span>Kecamatan Ambulu &middot; Kabupaten Jember &middot; Jawa Timur</span>
+          </p>
+        </div>
+
+        <!-- Worldline Subtle Footer Wordmark -->
+        <div class="gridora-footer-wordmark" aria-hidden="true">SUMBEREJO 04</div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Scripts -->
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/api.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script type="module" src="assets/js/firebase-public-sync.js"></script>
+  <script type="module" src="assets/js/gridora-motion.js"></script>
+</body>
+</html>

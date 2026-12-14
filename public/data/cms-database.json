@@ -1,0 +1,476 @@
+{
+  "updatedAt": "2026-11-03T15:52:01.742Z",
+  "config": {
+    "namaSekolah": "SDN SUMBEREJO 04 AMBULU",
+    "alamat": "Jl Lapangan No 88 Krajan Kidul Sumberejo Kecamatan Ambulu Jember Jawatimur",
+    "telepon": "(0338) 123456",
+    "email": "sumbersdn@gmail.com",
+    "whatsapp": "6281933775544",
+    "jamLayanan": "Senin - Kamis, 07:00 - 13:00 WIB",
+    "mapEmbedUrl": "https://maps.google.com/maps?q=SDN+Sumberejo&t=&z=15&ie=UTF8&iwloc=&output=embed",
+    "spmbStatus": "buka",
+    "spmbMulai": "2027-01-10",
+    "spmbSelesai": "2027-01-31",
+    "spmbJadwalBerikutnya": "Pendaftaran Gelombang Berikutnya dibuka Mei 2027",
+    "biayaPendaftaran": "Gratis (Bebas Biaya)",
+    "akreditasi": "A",
+    "jumlahSiswa": "287",
+    "jumlahGuru": "19",
+    "sambutanKepsek": "Assalamu’alaikum warahmatullahi wabarakatuh. Puji syukur kita panjatkan ke hadirat Allah SWT, Tuhan Yang Maha Esa. Selamat datang di website resmi SDN Sumberejo 04. Kami berkomitmen untuk menjadikan SDN Sumberejo 04 sebagai lingkungan pendidikan yang aman, nyaman, inklusif, dan menyenangkan bagi seluruh peserta didik.",
+    "visiTeks": "MENJADI SEKOLAH KREATIF MODERN YANG UNGGUL DALAM PRESTASI DAN MULIA DALAM BERAKHLAQ",
+    "misiTeks": "- Menumbuhkembangkan penghayatan dan pengamalan nilai-nilai keagamaan dalam kehidupan sehari-hari di lingkungan sekolah.\n- Menyelenggarakan proses pembelajaran yang inovatif, kreatif, efektif, menyenangkan, dan berpusat pada murid (Student-Centered Learning).\n- Mendorong dan memfasilitasi minat, bakat, serta potensi siswa melalui kegiatan akademik dan ekstrakurikuler yang terarah.\n- Membentuk karakter disiplin, sopan santun, gotong royong, dan cinta tanah air sesuai nilai-nilai Profil Pelajar Pancasila.\n- Menciptakan budaya sekolah yang bersih, sehat, rindang, ramah anak, dan peduli terhadap kelestarian lingkungan.",
+    "sejarahTeks": "SDN Sumberejo 04 didirikan pada tahun 1960, sebagai bagian dari upaya untuk mendukung program pendidikan dasar di wilayah Kec. Ambulu khususnya Desa Sumberejo Dusun Krajan berada di Jalan Lapangan No 88. SDN Sumberejo 04 memiliki fasilitas infrastruktur yang lengkap dengan berbagai kondisi yang bagus dan nyaman, serta menjadi salah satu SD Favorit di Desa Sumberejo karena torehan prestasi akademik dan non-akademik.",
+    "batasHarianDaftar": "100",
+    "alurKicker": "RITME EKOSISTEM SEKOLAH",
+    "alurJudulUtama": "Dari embun pagi hingga kemah karakter.",
+    "alurJudulSub": "Perjalanan harian siswa yang terukur dan menyenangkan."
+  },
+  "collections": {
+    "AlurHarian": [
+      {
+        "id": "ALR-001",
+        "urutan": 1,
+        "waktu": "07:00 WIB",
+        "kategori": "PEMBIASAAN KARAKTER",
+        "judul": "Penyambutan Hangat & Gerakan Literasi Pagi",
+        "subjudul": "Membangun kesiapan mental, adab sopan santun, dan kegemaran membaca sebelum kelas dimulai.",
+        "deskripsi": "Setiap pagi dimulai di gerbang sekolah dengan senyum, salam, sapa bersama Bapak/Ibu Guru, dilanjutkan doa bersama dan membaca buku cerita pilihan selama 15 menit.",
+        "poin": "Budaya 5S (Senyum, Salam, Sapa, Sopan, Santun) di gerbang sekolah\nPojok baca di setiap sudut kelas dengan ratusan koleksi buku ramah anak\nJurnal literasi harian yang dipantau wali kelas dan orang tua",
+        "metrikNilai": "15 Menit",
+        "metrikLabel": "Fokus Literasi Harian",
+        "tema": "emerald",
+        "fotoUrl": "/assets/aistudio/image_65df5734.png",
+        "tampil": true
+      },
+      {
+        "id": "ALR-002",
+        "urutan": 2,
+        "waktu": "08:30 WIB",
+        "kategori": "KURIKULUM MERDEKA",
+        "judul": "Eksplorasi Sains, Numerasi & Nalar Kritis",
+        "subjudul": "Pembelajaran interaktif berbasis proyek yang memantik rasa ingin tahu setiap anak.",
+        "deskripsi": "Ruang kelas bertransformasi menjadi ruang diskusi aktif. Siswa belajar memecahkan masalah nyata melalui eksperimen sederhana, alat peraga edukatif, dan kerja kelompok.",
+        "poin": "Metode Student-Centered Learning yang adaptif terhadap kecepatan belajar anak\nPemanfaatan media interaktif & alat peraga sains kontekstual\nAsesmen formatif yang menghargai proses dan keberanian bertanya",
+        "metrikNilai": "100%",
+        "metrikLabel": "Kurikulum Merdeka Aktif",
+        "tema": "gold",
+        "fotoUrl": "/assets/aistudio/image_9a6a7bd5.png",
+        "tampil": true
+      },
+      {
+        "id": "ALR-003",
+        "urutan": 3,
+        "waktu": "10:15 WIB",
+        "kategori": "WAWASAN LINGKUNGAN",
+        "judul": "Laboratorium Alam & Budaya Sekolah Hijau",
+        "subjudul": "Belajar langsung dari ekosistem taman sekolah, apotek hidup, dan pembiasaan ramah lingkungan.",
+        "deskripsi": "Halaman hijau SDN Sumberejo 04 menjadi laboratorium terbuka. Siswa merawat tanaman obat keluarga (TOGA), memilah sampah organik-anorganik, dan menjaga keasrian lingkungan.",
+        "poin": "Praktik langsung budidaya tanaman TOGA dan kebun edukasi sekolah\nProgram diet plastik & pengelolaan bank sampah mini ramah anak\nLingkungan belajar sejuk, sehat, dan bebas polusi di desa Sumberejo",
+        "metrikNilai": "6 Zona",
+        "metrikLabel": "Area Hijau & Fasilitas Edukasi",
+        "tema": "cyan",
+        "fotoUrl": "/assets/aistudio/image_5c453520.png",
+        "tampil": true
+      },
+      {
+        "id": "ALR-004",
+        "urutan": 4,
+        "waktu": "13:30 WIB",
+        "kategori": "KEPEMIMPINAN & BAKAT",
+        "judul": "Kemah Karakter, Pramuka & Pentas Bakat Siswa",
+        "subjudul": "Mengasah kemandirian, gotong royong, seni budaya Nusantara, dan prestasi olahraga.",
+        "deskripsi": "Selepas jam akademik, siswa menyalurkan energi positif melalui Pramuka, tari tradisional, olahraga prestasi, serta kegiatan perkemahan yang membangun mental tangguh.",
+        "poin": "Ekstrakurikuler wajib Pramuka untuk kemandirian dan kepemimpinan\nPelatihan rutin Seni Tari Tradisional & Klub Olahraga berprestasi\nKemah bakti dan gelar karya siswa setiap akhir semester",
+        "metrikNilai": "A",
+        "metrikLabel": "Akreditasi Unggul Nasional",
+        "tema": "amber",
+        "fotoUrl": "/assets/aistudio/image_e537deb1.png",
+        "tampil": true
+      }
+    ],
+    "Pengumuman": [
+      {
+        "id": "ann-sumpah-pemuda-2026",
+        "judul": "PERINGATAN HARI SUMPAH PEMUDA",
+        "tanggal": "2026-10-28",
+        "kategori": "Kegiatan Sekolah",
+        "fotoUrl": "assets/img/pengumuman-sumpah-pemuda.svg",
+        "isi": "Diberitahukan kepada seluruh siswa-siswi dan orang tua/wali murid SDN Sumberejo 04, dalam rangka memperingati Hari Sumpah Pemuda pada tanggal 28 Oktober 2026, sekolah akan menyelenggarakan kegiatan dengan rincian sebagai berikut:\n\nHari, tanggal: Rabu, 28 Oktober 2026\nWaktu: Pukul 07.00 WIB – Selesai\nKegiatan: Upacara Bendera Peringatan Hari Sumpah Pemuda & Kegiatan Literasi/Kreativitas Siswa\nPakaian/Seragam: Pakaian Adat / Batik Sekolah / Seragam Pramuka\n\nDiharapkan seluruh siswa hadir tepat waktu dan mengikuti seluruh rangkaian kegiatan dengan tertib dan penuh semangat.",
+        "tampil": true
+      },
+      {
+        "id": "ann-pts-2026",
+        "judul": "Jadwal Penilaian Tengah Semester (PTS)",
+        "tanggal": "2026-10-25",
+        "kategori": "Akademik",
+        "fotoUrl": "assets/img/pengumuman-pts.svg",
+        "isi": "Diberitahukan kepada seluruh siswa-siswi, bahwa pelaksanaan Penilaian Tengah Semester (PTS) akan dilaksanakan pada tanggal 2 November – 7 November 2026. Mohon semua siswa mempersiapkan diri dengan baik dan belajar secara teratur. Jadwal mata pelajaran harian dapat dilihat melalui lembar informasi yang dibagikan wali kelas masing-masing.",
+        "tampil": true
+      },
+      {
+        "id": "ann-rapat-ortu-2026",
+        "judul": "Rapat Orang Tua Wali Murid",
+        "tanggal": "2026-10-22",
+        "kategori": "Orang Tua",
+        "fotoUrl": "assets/img/pengumuman-rapat-ortu.svg",
+        "isi": "Diberitahukan kepada seluruh orang tua/wali murid kelas 1–6 bahwa akan dilaksanakan Rapat Orang Tua/Wali Murid pada tanggal 30 Oktober 2026 pukul 08.00 WIB di ruang kelas masing-masing. Kehadiran Bapak/Ibu sangat kami harapkan guna membahas perkembangan kurikulum, pembinaan karakter, serta persiapan agenda semester berjalan.",
+        "tampil": true
+      }
+    ],
+    "Guru": [
+      {
+        "id": "GUR-20261029-234141",
+        "nama": "SAMSUL ARIFIN, S.Pd",
+        "jabatan": "Kepala Sekolah",
+        "fotoUrl": "https://lh3.googleusercontent.com/d/1TlbVqCuEIaYKvwiSiO_6veO4wPNQ1zyO",
+        "urutan": 1,
+        "tampil": true
+      },
+      {
+        "id": "GUR-002",
+        "nama": "Siti Aminah, S.Pd.SD",
+        "jabatan": "Guru Kelas 1",
+        "fotoUrl": "",
+        "urutan": 2,
+        "tampil": true
+      },
+      {
+        "id": "GUR-003",
+        "nama": "Ahmad Rofi'i, S.Pd.SD",
+        "jabatan": "Guru Kelas 2 & Pembina Pramuka",
+        "fotoUrl": "",
+        "urutan": 3,
+        "tampil": true
+      },
+      {
+        "id": "GUR-004",
+        "nama": "Endang Sri Wahyuni, S.Pd.",
+        "jabatan": "Guru Kelas 3 & Koordinator Seni",
+        "fotoUrl": "",
+        "urutan": 4,
+        "tampil": true
+      },
+      {
+        "id": "GUR-005",
+        "nama": "Budi Hartono, S.Pd.SD",
+        "jabatan": "Guru Kelas 4",
+        "fotoUrl": "",
+        "urutan": 5,
+        "tampil": true
+      },
+      {
+        "id": "GUR-006",
+        "nama": "Dewi Ratnasari, S.Pd.",
+        "jabatan": "Guru Kelas 5",
+        "fotoUrl": "",
+        "urutan": 6,
+        "tampil": true
+      },
+      {
+        "id": "GUR-007",
+        "nama": "Wahyu Setiawan, S.Pd.SD",
+        "jabatan": "Guru Kelas 6",
+        "fotoUrl": "",
+        "urutan": 7,
+        "tampil": true
+      },
+      {
+        "id": "GUR-008",
+        "nama": "Imam Santoso, S.Pd.",
+        "jabatan": "Guru PJOK & Pembina Olahraga",
+        "fotoUrl": "",
+        "urutan": 8,
+        "tampil": true
+      }
+    ],
+    "Ekstrakurikuler": [
+      {
+        "id": "EKS-001",
+        "nama": "Pramuka (Wajib)",
+        "deskripsi": "Melatih kemandirian, kedisiplinan, kerjasama tim, kecakapan bertahan hidup di alam, dan jiwa kepemimpinan.",
+        "pembina": "Ahmad Rofi'i, S.Pd.SD",
+        "jadwal": "Jumat, 13:30 - 15:00 WIB",
+        "fotoUrl": "",
+        "tampil": true
+      },
+      {
+        "id": "EKS-002",
+        "nama": "Seni Tari Tradisional",
+        "deskripsi": "Mengenalkan kekayaan seni budaya Nusantara, melatih kepekaan ritme, kelenturan gerak, dan rasa percaya diri siswa.",
+        "pembina": "Endang Sri Wahyuni, S.Pd.",
+        "jadwal": "Kamis, 13:30 - 15:00 WIB",
+        "fotoUrl": "",
+        "tampil": true
+      },
+      {
+        "id": "EKS-003",
+        "nama": "Klub Bulu Tangkis & Olahraga",
+        "deskripsi": "Mengasah keterampilan fisik, sportivitas, daya tahan tubuh, dan teknik dasar cabang olahraga prestasi.",
+        "pembina": "Imam Santoso, S.Pd.",
+        "jadwal": "Sabtu, 08:00 - 10:00 WIB",
+        "fotoUrl": "",
+        "tampil": true
+      }
+    ],
+    "Fasilitas": [
+      {
+        "id": "FAS-001",
+        "nama": "Ruang Kelas Representatif",
+        "deskripsi": "Ruang kelas yang luas, ventilasi udara yang baik, pencahayaan alami cukup, serta dilengkapi papan tulis interaktif dan media pembelajaran.",
+        "fotoUrl": "",
+        "urutan": 1,
+        "tampil": true
+      },
+      {
+        "id": "FAS-002",
+        "nama": "Perpustakaan Ramah Anak",
+        "deskripsi": "Koleksi ribuan buku cerita, ensiklopedia anak, buku pelajaran tematik, dan area baca beralas karpet yang santai serta nyaman.",
+        "fotoUrl": "",
+        "urutan": 2,
+        "tampil": true
+      },
+      {
+        "id": "FAS-003",
+        "nama": "Lapangan Olahraga & Upacara",
+        "deskripsi": "Lapangan multifungsi beraspal halus untuk kegiatan senam pagi, upacara bendera hari Senin, bulu tangkis, voli, dan futsal mini.",
+        "fotoUrl": "",
+        "urutan": 3,
+        "tampil": true
+      },
+      {
+        "id": "FAS-004",
+        "nama": "Ruang UKS (Kesehatan)",
+        "deskripsi": "Fasilitas pertolongan pertama pada kecelakaan (P3K), tempat tidur istirahat, timbangan badan, alat ukur tinggi badan, dan pengawasan berkala Puskesmas.",
+        "fotoUrl": "",
+        "urutan": 4,
+        "tampil": true
+      },
+      {
+        "id": "FAS-005",
+        "nama": "Taman & Halaman Hijau",
+        "deskripsi": "Taman sekolah yang asri ditanami tanaman hias dan apotek hidup (TOGA), menciptakan udara sejuk sekaligus media belajar sains lingkungan.",
+        "fotoUrl": "",
+        "urutan": 5,
+        "tampil": true
+      },
+      {
+        "id": "FAS-006",
+        "nama": "Sanitasi & Toilet Bersih",
+        "deskripsi": "Toilet terpisah untuk siswa laki-laki, perempuan, dan guru dengan ketersediaan air bersih melimpah serta fasilitas cuci tangan bersabun.",
+        "fotoUrl": "",
+        "urutan": 6,
+        "tampil": true
+      }
+    ],
+    "Galeri": [
+      {
+        "id": "GAL-001",
+        "judul": "Upacara Peringatan Hari Sumpah Pemuda & Kreasi Budaya",
+        "tanggal": "2026-10-28",
+        "tipe": "foto",
+        "url": "assets/img/pengumuman-sumpah-pemuda.svg",
+        "tampil": true
+      },
+      {
+        "id": "GAL-002",
+        "judul": "Gotong Royong & Perawatan Lingkungan Sekolah Asri",
+        "tanggal": "2026-10-26",
+        "tipe": "foto",
+        "url": "assets/aistudio/image_1e1dda82.png",
+        "tampil": true
+      },
+      {
+        "id": "GAL-003",
+        "judul": "Kegiatan Belajar Mengajar & Evaluasi Akademik Terpadu",
+        "tanggal": "2026-10-25",
+        "tipe": "foto",
+        "url": "assets/img/pengumuman-pts.svg",
+        "tampil": true
+      },
+      {
+        "id": "GAL-004",
+        "judul": "Pembelajaran Kolaboratif Luar Kelas Bersama Guru",
+        "tanggal": "2026-10-24",
+        "tipe": "foto",
+        "url": "assets/aistudio/image_d90df87b.png",
+        "tampil": true
+      },
+      {
+        "id": "GAL-005",
+        "judul": "Sinergi Orang Tua / Wali Murid & Komite Sekolah",
+        "tanggal": "2026-10-22",
+        "tipe": "foto",
+        "url": "assets/img/pengumuman-rapat-ortu.svg",
+        "tampil": true
+      },
+      {
+        "id": "GAL-006",
+        "judul": "Gedung & Kawasan Belajar Ramah Anak SDN Sumberejo 04",
+        "tanggal": "2026-10-20",
+        "tipe": "foto",
+        "url": "assets/img/kampus-arsitektur-viewport.png",
+        "tampil": true
+      }
+    ]
+  },
+  "pendaftarList": [
+    {
+      "nomorPendaftaran": "SPMB-2026-0001",
+      "waktuDaftar": "2026-10-28 08:30:00",
+      "namaMurid": "Rizky Aditya Pratama",
+      "nik": "3509121505200001",
+      "tempatLahir": "Jember",
+      "tanggalLahir": "2020-05-15",
+      "jenisKelamin": "Laki-laki",
+      "namaOrtu": "Hendra Pratama",
+      "nikOrtu": "3509121001880002",
+      "hp": "081234567891",
+      "email": "hendra.pratama@example.com",
+      "alamat": "Dusun Krajan Kidul RT 02 RW 01 Desa Sumberejo, Kec. Ambulu, Jember",
+      "asalTk": "TK Pertiwi Sumberejo",
+      "linkKk": "assets/img/logo.svg",
+      "linkAkta": "assets/img/logo.svg",
+      "status": "baru",
+      "catatanAdmin": ""
+    },
+    {
+      "nomorPendaftaran": "SPMB-2026-0002",
+      "waktuDaftar": "2026-10-27 10:15:00",
+      "namaMurid": "Aisyah Putri Rahmawati",
+      "nik": "3509122208200003",
+      "tempatLahir": "Jember",
+      "tanggalLahir": "2020-08-22",
+      "jenisKelamin": "Perempuan",
+      "namaOrtu": "Slamet Raharjo",
+      "nikOrtu": "3509120504850004",
+      "hp": "081345678902",
+      "email": "slamet.raharjo@example.com",
+      "alamat": "Jl. Lapangan No. 42 Krajan Kidul, Sumberejo, Ambulu",
+      "asalTk": "RA Perwanida Sumberejo",
+      "linkKk": "assets/img/logo.svg",
+      "linkAkta": "assets/img/logo.svg",
+      "status": "diterima",
+      "catatanAdmin": "Berkas KK dan Akta lengkap dan sesuai."
+    }
+  ],
+  "mediaList": [
+    {
+      "id": "MED-001",
+      "fileId": "local-sumpah-pemuda",
+      "url": "/assets/img/pengumuman-sumpah-pemuda.svg",
+      "alt": "Banner Sumpah Pemuda",
+      "namaAsli": "pengumuman-sumpah-pemuda.svg",
+      "diunggah": "2026-10-28 07:00",
+      "oleh": "kepsek"
+    },
+    {
+      "id": "MED-002",
+      "fileId": "local-pts",
+      "url": "/assets/img/pengumuman-pts.svg",
+      "alt": "Banner PTS",
+      "namaAsli": "pengumuman-pts.svg",
+      "diunggah": "2026-10-25 08:00",
+      "oleh": "editor"
+    },
+    {
+      "id": "MED-003",
+      "fileId": "local-rapat-ortu",
+      "url": "/assets/img/pengumuman-rapat-ortu.svg",
+      "alt": "Banner Rapat Orang Tua",
+      "namaAsli": "pengumuman-rapat-ortu.svg",
+      "diunggah": "2026-10-22 09:00",
+      "oleh": "editor"
+    }
+  ],
+  "users": [
+    {
+      "id": "USR-FB-OWNER",
+      "uid": "uid-superadmin-test",
+      "email": "bahanajarp@gmail.com",
+      "nama": "Superadmin Utama (Google)",
+      "role": "superadmin",
+      "status": "active",
+      "fotoProfil": "",
+      "createdAt": "2026-01-01 00:00:00",
+      "updatedAt": "2026-11-03T15:52:01.742Z",
+      "lastLogin": "2026-11-03T15:52:01.742Z",
+      "namaPengguna": "bahanajarp",
+      "namaTampil": "Superadmin Utama (Google)",
+      "peran": "superadmin",
+      "aktif": true,
+      "firebaseUid": "uid-superadmin-test"
+    },
+    {
+      "id": "USR-001",
+      "uid": "google-sumbersdn_gmail_com",
+      "email": "sumbersdn@gmail.com",
+      "nama": "Kepala Sekolah (Samsul Arifin, S.Pd)",
+      "role": "superadmin",
+      "status": "active",
+      "fotoProfil": "",
+      "createdAt": "2026-01-01 00:00:00",
+      "updatedAt": "2026-11-03 00:00:00",
+      "lastLogin": "",
+      "namaPengguna": "kepsek",
+      "namaTampil": "Kepala Sekolah (Samsul Arifin, S.Pd)",
+      "peran": "superadmin",
+      "aktif": true,
+      "firebaseUid": "google-sumbersdn_gmail_com"
+    },
+    {
+      "id": "USR-002",
+      "uid": "",
+      "email": "endang.humas@gmail.com",
+      "nama": "Ibu Endang (Humas)",
+      "role": "editor",
+      "status": "active",
+      "fotoProfil": "",
+      "createdAt": "2026-01-01 00:00:00",
+      "updatedAt": "2026-11-03 00:00:00",
+      "lastLogin": "",
+      "namaPengguna": "editor",
+      "namaTampil": "Ibu Endang (Humas)",
+      "peran": "editor",
+      "aktif": true
+    },
+    {
+      "id": "USR-003",
+      "uid": "",
+      "email": "panitia.spmb.sbj04@gmail.com",
+      "nama": "Panitia SPMB",
+      "role": "admin_spmb",
+      "status": "active",
+      "fotoProfil": "",
+      "createdAt": "2026-01-01 00:00:00",
+      "updatedAt": "2026-11-03 00:00:00",
+      "lastLogin": "",
+      "namaPengguna": "panitia",
+      "namaTampil": "Panitia SPMB",
+      "peran": "admin_spmb",
+      "aktif": true
+    }
+  ],
+  "logs": [
+    {
+      "waktu": "2026-11-03 15:52:01",
+      "pengguna": "bahanajarp",
+      "aksi": "LOGIN_FIREBASE_GOOGLE",
+      "modul": "Auth",
+      "ringkasan": "Masuk terverifikasi Firebase Google Auth (bahanajarp@gmail.com). UID: uid-superadmin-test"
+    },
+    {
+      "waktu": "2026-11-03 15:21:00",
+      "pengguna": "bahanajarp",
+      "aksi": "LOGIN_GOOGLE",
+      "modul": "Auth",
+      "ringkasan": "Masuk menggunakan Akun Google Terdaftar (bahanajarp@gmail.com)."
+    },
+    {
+      "waktu": "2026-10-29 08:00:00",
+      "pengguna": "kepsek",
+      "aksi": "SYNC_DATABASE",
+      "modul": "Sistem",
+      "ringkasan": "Database terpusat aktif dan tersinkron secara realtime lintas perangkat (HP & Laptop)."
+    }
+  ]
+}

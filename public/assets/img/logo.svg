@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="100%" height="100%">
+  <defs>
+    <linearGradient id="shieldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#14532d"/>
+      <stop offset="55%" stop-color="#0f5338"/>
+      <stop offset="100%" stop-color="#062e1e"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef08a"/>
+      <stop offset="45%" stop-color="#facc15"/>
+      <stop offset="100%" stop-color="#ca8a04"/>
+    </linearGradient>
+    <linearGradient id="globeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fde047"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+
+  <!-- Outer Circle with Rich Gold Border -->
+  <circle cx="60" cy="60" r="56" fill="#ffffff" stroke="url(#goldGrad)" stroke-width="4.5" filter="url(#shadow)"/>
+  <circle cx="60" cy="60" r="50.5" fill="none" stroke="#eab308" stroke-width="1.4" stroke-dasharray="3 2"/>
+
+  <!-- Inner Pentagon / Shield Crest -->
+  <path d="M 60 15 L 90 30 L 84 74 C 78 86 60 95 60 97 C 60 95 42 86 36 74 L 30 30 Z" fill="url(#shieldGrad)" stroke="url(#goldGrad)" stroke-width="2.6"/>
+
+  <!-- Gold Laurel Wreath Branches -->
+  <g fill="url(#goldGrad)">
+    <!-- Left leaves -->
+    <path d="M 24 50 C 20 42 26 35 26 35 C 26 35 29 43 24 50 Z"/>
+    <path d="M 22 62 C 17 55 23 48 23 48 C 23 48 27 55 22 62 Z"/>
+    <path d="M 25 74 C 19 68 24 61 24 61 C 24 61 29 67 25 74 Z"/>
+    <path d="M 32 84 C 26 79 30 72 30 72 C 30 72 36 77 32 84 Z"/>
+    <path d="M 43 92 C 37 88 40 81 40 81 C 40 81 47 85 43 92 Z"/>
+    <!-- Right leaves -->
+    <path d="M 96 50 C 100 42 94 35 94 35 C 94 35 91 43 96 50 Z"/>
+    <path d="M 98 62 C 103 55 97 48 97 48 C 97 48 93 55 98 62 Z"/>
+    <path d="M 95 74 C 101 68 96 61 96 61 C 96 61 91 67 95 74 Z"/>
+    <path d="M 88 84 C 94 79 90 72 90 72 C 90 72 84 77 88 84 Z"/>
+    <path d="M 77 92 C 83 88 80 81 80 81 C 80 81 73 85 77 92 Z"/>
+  </g>
+
+  <!-- Golden Globe Symbol (Simbol Globe Emas) -->
+  <g transform="translate(60, 41)">
+    <circle cx="0" cy="0" r="14.5" fill="url(#globeGrad)" stroke="#fef08a" stroke-width="1.3"/>
+    <ellipse cx="0" cy="0" rx="7.2" ry="14.5" fill="none" stroke="#713f12" stroke-width="1.1" opacity="0.75"/>
+    <line x1="-14.5" y1="0" x2="14.5" y2="0" stroke="#713f12" stroke-width="1.1" opacity="0.75"/>
+    <path d="M -12.5 -6.5 Q 0 -3.5 12.5 -6.5" fill="none" stroke="#713f12" stroke-width="1" opacity="0.7"/>
+    <path d="M -12.5 6.5 Q 0 3.5 12.5 6.5" fill="none" stroke="#713f12" stroke-width="1" opacity="0.7"/>
+    <line x1="0" y1="-14.5" x2="0" y2="14.5" stroke="#713f12" stroke-width="1.1" opacity="0.75"/>
+  </g>
+
+  <!-- Open Book Symbol (Simbol Buku Terbuka) -->
+  <path d="M 60 61 C 52 56 41 56 39 59 L 39 78 C 46 75 53 76 60 80 C 67 76 74 75 81 78 L 81 59 C 79 56 68 56 60 61 Z" fill="#ffffff" stroke="url(#goldGrad)" stroke-width="1.8"/>
+  <line x1="60" y1="61" x2="60" y2="80" stroke="#ca8a04" stroke-width="1.6"/>
+  <line x1="43" y1="65" x2="55" y2="63" stroke="#94a3b8" stroke-width="1.2"/>
+  <line x1="43" y1="69" x2="55" y2="67" stroke="#94a3b8" stroke-width="1.2"/>
+  <line x1="43" y1="73" x2="55" y2="71" stroke="#94a3b8" stroke-width="1.2"/>
+  <line x1="65" y1="63" x2="77" y2="65" stroke="#94a3b8" stroke-width="1.2"/>
+  <line x1="65" y1="67" x2="77" y2="69" stroke="#94a3b8" stroke-width="1.2"/>
+  <line x1="65" y1="71" x2="77" y2="73" stroke="#94a3b8" stroke-width="1.2"/>
+
+  <!-- Gold Ribbon Banner at Bottom -->
+  <path d="M 26 97 L 38 92 L 60 95 L 82 92 L 94 97 L 90 105 L 60 102 L 30 105 Z" fill="url(#goldGrad)" stroke="#854d0e" stroke-width="1.1"/>
+  <text x="60" y="100.5" font-family="'Segoe UI', Roboto, sans-serif" font-size="6.2" font-weight="800" fill="#062e1e" text-anchor="middle" letter-spacing="0.8">SDN SUMBEREJO 04</text>
+</svg>
